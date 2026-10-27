@@ -4,11 +4,55 @@
     <subtitle>Développeur front-end hybride UI et UX</subtitle>
     <link href="feed.xml" rel="self" />
     <link href="https://olivier3lanc.me/feed.xml" />
-    <updated>2026-09-09T00:00:00Z</updated>
+    <updated>2026-10-27T00:00:00Z</updated>
     <id>https://olivier3lanc.me/feed.xml</id>
     <author>
         <name>Olivier 3lanc</name>
     </author>
+        <entry>
+            <title>Frontend Links October 2026</title>
+            <link href="https://olivier3lanc.me/blog/2026-10-new-frontend-links-october-2026/" />
+            <updated>2026-10-27T00:00:00Z</updated>
+            <id>https://olivier3lanc.me/blog/2026-10-new-frontend-links-october-2026/</id>
+            <author>
+                <name>Olivier 3lanc</name>
+            </author>
+            <content type="html">
+                
+                    &lt;img src=&quot;https://og-image.vercel.app/**Frontend%20Links%20**October%202026.png?theme=dark&amp;md=1&amp;fontFamily=source-sans-pro&amp;fontSize=100px&quot; alt=&quot;Frontend Links October 2026&quot;&gt;
+                &lt;h2&gt;Tools&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://ffmpeg-commander.com/&quot;&gt;ffmpeg-commander&lt;/a&gt; FFmpeg Command Generator for Common Encoding Workflows. Build FFmpeg commands without memorizing every flag.&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://scribeo.forge.apps.education.fr/&quot;&gt;Scribéo&lt;/a&gt; La transcription souveraine, de la dictée au compte rendu.&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://trycloudflare.com/&quot;&gt;Put localhost on the Internet&lt;/a&gt; One command creates a public, encrypted URL for anything running on your machine. No account, DNS records, or open ports.&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/CapSoftware/Cap&quot;&gt;CAP&lt;/a&gt; Open source Loom alternative. Beautiful, shareable screen recordings. Beautiful, shareable screen recordings. Open source, fast, and built for teams that want to own their data.&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://3dsvg.design/&quot;&gt;3dsvg&lt;/a&gt; The easiest way to turn SVGs into 3D. Turn any SVG into interactive 3D objects. Animate and export as 4K image or video. 100% free, no account or subscription needed.&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://getartcraft.com/&quot;&gt;ArtCraft — Controllable AI for Artists&lt;/a&gt; ArtCraft is the open-source desktop app for generating AI video and images — built for artists who want real control.&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://primaire.forge.apps.education.fr&quot;&gt;La Forge Primaire&lt;/a&gt; Espace conçu par et pour les enseignants autour du partage de ressources éducatives libres. Ressources libres de la Forge des Communs Numériques Éducatifs sélectionnées par sa communauté primaire.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Fonts&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://fontglyph.com/&quot;&gt;fontglyph&lt;/a&gt; Free In-Browser SVG to WOFF2 Web Font Converter. Easily manage and convert custom SVG glyphs into a unified WOFF2 web font entirely in your browser. 100% free, secure, and privacy-first.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;JavaScript&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://neat-annotations.syabro.com/&quot;&gt;neat-annotations&lt;/a&gt; Neat hand-drawn annotations for your page: arrows and handwritten labels.Pure CSS, no JavaScript, one small file.&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/davatron5000/microlighter&quot;&gt;MicroLighter&lt;/a&gt; A zero-dep syntax highlighter that uses the CSS Highlights API&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://chartist.dev/&quot;&gt;Chartist&lt;/a&gt; Simple, responsive charts drawn in SVG and styled with CSS. Tiny, typed, and happy without a build step.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Learning&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://jakearchibald.com/2026/jpeg-xl-vs-avif/&quot;&gt;JPEG XL vs AVIF for web use-cases&lt;/a&gt; JPEG XL has now landed in all major browsers, so Jake Archibald took a closer look at what it&#39;s good/bad at compared to other formats.&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://css-tricks.com/animating-css-border-image/&quot;&gt;Animating CSS border-image &lt;/a&gt; Border images are an overlooked feature. One neat fact is that border image slices can run across entire borders on an element, and animating it creates beautiful effects.&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://interfaces.dev/cheat-sheet&quot;&gt;Interface cheat sheet&lt;/a&gt; A mix of best practices and personal preferences that help build better interfaces.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Fun&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://page-rage.com/&quot;&gt;Page Rage&lt;/a&gt; Page Rage is a free game that lets you destroy any page. Dealing with things in a healthy way is overrated. Hide from your problems and break things instead!&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://blog.alena.rocks/en/artifacts/html-elements/&quot;&gt;Periodic Table of HTML Elements&lt;/a&gt; All 115 elements of the current HTML specification laid out as a periodic table: search, filters by spec section and links to MDN.&lt;/li&gt;
+&lt;/ul&gt;
+</content>
+        </entry>
         <entry>
             <title>Frontend Links September 2026</title>
             <link href="https://olivier3lanc.me/blog/2026-09-new-frontend-links-september-2026/" />

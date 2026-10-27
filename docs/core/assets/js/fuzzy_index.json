@@ -125,6 +125,11 @@
             "description": "Réalisations web dans le cadre de mon travail "
         },
         {
+            "url": "/blog/2026-10-new-frontend-links-october-2026/",
+            "title": "Frontend Links October 2026",
+            "description": "Newly added links post frontend-links"
+        },
+        {
             "url": "/frontend-links/",
             "title": "Frontend links",
             "description": "A curated list of useful front-end tools, libraries and nice web things. frontend-links"

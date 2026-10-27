@@ -7,7 +7,7 @@ permalink: frontend-links/index.html
 eleventyNavigation:
     key: Frontend links
     order: 90
-date: 2026-10-08
+date: 2026-10-27
 tags:
     - frontend-links
 ogImageUrl: "https://og-image.vercel.app/**Frontend%20Links**.png?theme=dark&md=1&fontFamily=source-sans-pro&fontSize=140px"
@@ -288,6 +288,7 @@ ogImageUrl: "https://og-image.vercel.app/**Frontend%20Links**.png?theme=dark&md=
 
 ## Fonts
 
+* [fontglyph](https://fontglyph.com/) Free In-Browser SVG to WOFF2 Web Font Converter. Easily manage and convert custom SVG glyphs into a unified WOFF2 web font entirely in your browser. 100% free, secure, and privacy-first.
 * [Codeface](https://github.com/chrissimpkins/codeface) Typefaces for source code beautification
 * [Font with Built-In Syntax Highlighting ](https://blog.glyphdrawing.club/font-with-built-in-syntax-highlighting/) An experiment in javascript-free syntax highlighting, made possible by opentype contextual alternates and COLR table.
 * [FontSelf](https://www.fontself.app/) Self-hosted Google Fonts configurator.
@@ -324,6 +325,8 @@ ogImageUrl: "https://og-image.vercel.app/**Frontend%20Links**.png?theme=dark&md=
 
 ## Fun to try
 
+* [Page Rage](https://page-rage.com/) Page Rage is a free game that lets you destroy any page. Dealing with things in a healthy way is overrated. Hide from your problems and break things instead!
+* [Periodic Table of HTML Elements](https://blog.alena.rocks/en/artifacts/html-elements/) All 115 elements of the current HTML specification laid out as a periodic table: search, filters by spec section and links to MDN.
 * [Ancient Earth](https://dinosaurpictures.org/ancient-earth) Earth looked very different long ago. Search for addresses across 750 million years of Earth's history.
 * [Browser APIs](https://codepen.io/web-strategist/pen/emdZBea)  The Browser Is Already a Supercomputer. Ten production-ready APIs built into every modern browser. No npm. No CDN. No dependencies. Just open the file and run. 
 * [100 Jumps](https://boredzebra.com/100jumps/) Hold to charge, release to jump. Land on 100 platforms to win — but one miss and it's over. How many attempts will it take you?
@@ -386,6 +389,7 @@ ogImageUrl: "https://og-image.vercel.app/**Frontend%20Links**.png?theme=dark&md=
 
 ## Hosting and domains
 
+* [Put localhost on the Internet](https://trycloudflare.com/) One command creates a public, encrypted URL for anything running on your machine. No account, DNS records, or open ports.
 * [slim.sh](https://slim.sh/)  Give your localhost a local or public URL. Turn localhost:3000 into https://app.test with path routing, HTTPS, HMR support, or get a public url without deployment. 
 * [Yunohost](https://yunohost.org/fr) Yunohost Documentation
 * [JS.ORG](https://js.org/) Dedicated to JavaScript and its awesome community since 2015
@@ -480,6 +484,7 @@ ogImageUrl: "https://og-image.vercel.app/**Frontend%20Links**.png?theme=dark&md=
 
 ## JS Charts
 
+* [Chartist](https://chartist.dev/) Simple, responsive charts drawn in SVG and styled with CSS. Tiny, typed, and happy without a build step.
 * [ChartGPU](https://github.com/ChartGPU/ChartGPU) Beautiful, open source, WebGPU-based charting library 
 * [Just Gage](https://github.com/toorshia/justgage) JustGage is a handy JavaScript plugin for generating and animating nice & clean dashboard gauges. It is based on Raphaël library for vector drawing. 
 
@@ -629,6 +634,7 @@ ogImageUrl: "https://og-image.vercel.app/**Frontend%20Links**.png?theme=dark&md=
 
 ## JS Syntax highlight
 
+* [MicroLighter](https://github.com/davatron5000/microlighter) A zero-dep syntax highlighter that uses the CSS Highlights API
 * [Shiki](https://github.com/shikijs/shiki) A beautiful yet powerful syntax highlighter 
 * [syntax-highlight-element](https://github.com/andreruffert/syntax-highlight-element) Syntax Highlighting using the CSS Custom Highlight API. The code is highlighted without having to wrap a bunch of `<span>` elements around each token, thanks to Prism's tokenizer and the CSS Custom Highlight API.
 
@@ -652,6 +658,7 @@ ogImageUrl: "https://og-image.vercel.app/**Frontend%20Links**.png?theme=dark&md=
 
 ## JS Tooltips
 
+* [neat-annotations](https://neat-annotations.syabro.com/) Neat hand-drawn annotations for your page: arrows and handwritten labels.Pure CSS, no JavaScript, one small file.
 * [Floating UI](https://github.com/floating-ui/floating-ui) A JavaScript library to position floating elements and create interactions for them. 
 * [tippyjs](https://github.com/atomiks/tippyjs) Tooltip, popover, dropdown, and menu library. Tooltip, popover, dropdown, and menu library.
 
@@ -688,6 +695,9 @@ ogImageUrl: "https://og-image.vercel.app/**Frontend%20Links**.png?theme=dark&md=
 
 ## Learning
 
+* [Animating CSS border-image ](https://css-tricks.com/animating-css-border-image/) Border images are an overlooked feature. One neat fact is that border image slices can run across entire borders on an element, and animating it creates beautiful effects.
+* [Interface cheat sheet](https://interfaces.dev/cheat-sheet) A mix of best practices and personal preferences that help build better interfaces.
+* [JPEG XL vs AVIF for web use-cases](https://jakearchibald.com/2026/jpeg-xl-vs-avif/) JPEG XL has now landed in all major browsers, so Jake Archibald took a closer look at what it's good/bad at compared to other formats.
 * [Hacker Laws](https://github.com/dwmkerr/hacker-laws) or [Hacker Laws](https://hacker-laws.com/) 🧠 Laws, Theories, Principles and Patterns for developers and technologists. 
 * [Laws of Software Engineering](https://lawsofsoftwareengineering.com/) A collection of principles and patterns that shape software systems, teams, and decisions.
 * [Modern CSS Round-Out Tabs](https://frontendmasters.com/blog/modern-css-round-out-tabs/) Quite a while back I made a set of “round out” tabs, where the literal tab part of the UI would connect to the content below with a rounded edge that flared out as it connected. A bit tricky of a situation, even now! 
@@ -821,8 +831,9 @@ ogImageUrl: "https://og-image.vercel.app/**Frontend%20Links**.png?theme=dark&md=
 * [regex101: build, test, and debug regex](https://regex101.com/) Regular expression tester with syntax highlighting, explanation, cheat sheet for PHP/PCRE, Python, GO, JavaScript, Java. Features a regex quiz & library.
 * [RegExr: Learn, Build, & Test RegEx](https://regexr.com/) RegExr is an online tool to learn, build, & test Regular Expressions (RegEx / RegExp).
 
-## Screen capture
+## Screen capture and screen recording
 
+* [CAP](https://github.com/CapSoftware/Cap) Open source Loom alternative. Beautiful, shareable screen recordings. Beautiful, shareable screen recordings. Open source, fast, and built for teams that want to own their data.
 * [OpenScreen](https://github.com/siddharthvaddem/openscreen) Create stunning demos for free. Open-source, no subscriptions, no watermarks, and free for commercial use. An alternative to Screen Studio. 
 
 ## Sitemaps Timelines and Roadmaps
@@ -833,6 +844,7 @@ ogImageUrl: "https://og-image.vercel.app/**Frontend%20Links**.png?theme=dark&md=
 
 ## SVG
 
+* [3dsvg](https://3dsvg.design/) The easiest way to turn SVGs into 3D. Turn any SVG into interactive 3D objects. Animate and export as 4K image or video. 100% free, no account or subscription needed.
 * [SVG Studio](https://www.svg.studio/) Inspect, edit, and optimize SVGs in the browser
 * [Hyvector](https://www.hyvector.com/) Your friendly vector editor.
 * [How to Perfectly Fit an SVG to its Contents Using JavaScript](https://typeofnan.dev/how-to-perfectly-fit-an-svg-to-its-contents-using-javascript/) Using the SVG tag on websites is handy, but its interface can be different than we\'re used to. Here\'s a handy way to fit the viewport of an SVG to its contents every time.
@@ -867,6 +879,10 @@ ogImageUrl: "https://og-image.vercel.app/**Frontend%20Links**.png?theme=dark&md=
 * [Haikei](https://app.haikei.app/) A web-based design tool to generate unique SVG design assets for websites, social media, blog posts, desktop and mobile wallpapers, posters, and more! Our generators let you discover, customize, randomize, and export generative SVG design assets ready to use with your favorite design tools.
 * [SVG Waves - Instantly generate waves](https://www.svgwaves.io/) An interactive playground to generate svg waves for your design. Customize wave types, colours, and more.
 
+## Transcription
+
+* [Scribéo](https://scribeo.forge.apps.education.fr/) La transcription souveraine, de la dictée au compte rendu.
+
 ## Typography
 
 * [Type Fluidity](https://wearerequired.github.io/fluidity/) Fluid type for the web.
@@ -895,6 +911,7 @@ ogImageUrl: "https://og-image.vercel.app/**Frontend%20Links**.png?theme=dark&md=
 
 ## Video
 
+* [ffmpeg-commander](https://ffmpeg-commander.com/) FFmpeg Command Generator for Common Encoding Workflows. Build FFmpeg commands without memorizing every flag.
 * [Frame Zero](https://www.framezero.app/) The Whiteboard Video Editor. A simpler way to create animated videos. Built for explaining ideas visually. 
 * [ffmpeg webCLI](https://tejaswigowda.com/ffmpeg-webCLI/) A progressive web app for video editing with ffmpeg.wasm. 100% local processing, no data leaves your browser.
 * [Open Cut](https://opencut.app/) The open source video editor. A simple but powerful video editor that gets the job done. Works on any platform.
