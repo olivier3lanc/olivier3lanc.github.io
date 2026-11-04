@@ -76,7 +76,7 @@ ogImageUrl: "https://og-image.vercel.app/**Frontend%20Links**.png?theme=dark&md=
 
 ## Base64
 
-* [b64.io - image optimisation & base64 encode](http://b64.io/) b64.io online image optimizer and base64 encoder
+* [Image to Base64 Converter](https://vayce.app/tools/image-to-base64-converter/) Convert an image to Base64 text for a data URL, CSS rule, HTML snippet, Markdown image, or API test payload. Add JPEG, PNG, or WebP files, choose the output format, then copy from each image card or download TXT files.
 
 ## Boilerplates
 
@@ -249,7 +249,8 @@ ogImageUrl: "https://og-image.vercel.app/**Frontend%20Links**.png?theme=dark&md=
 
 ## Development tools
 
-* [Internet Tool Wizzard](https://www.internettoolwizard.com/) Free online tools, done right. Fast, privacy-friendly utilities that run entirely in your browser — nothing is uploaded to a server. New tools are added continuously.
+* [Vayce.app](https://vayce.app/) Free tools for images, audio, video, text and data. All running entirely in your browser. No uploads · No accounts.
+* [Internet Tool Wizard](https://www.internettoolwizard.com/) Free online tools, done right. Fast, privacy-friendly utilities that run entirely in your browser — nothing is uploaded to a server. New tools are added continuously.
 * [Superposition: Use the design system you already have](https://superposition.design/) Extract your site's design tokens and use them everywhere
 * [Can I use... Support tables for HTML5, CSS3, etc](https://caniuse.com/) "Can I use" provides up-to-date browser support tables for support of front-end web technologies on desktop and mobile web browsers.
 * [Caninclude](https://caninclude.glitch.me/) 'Caninclude' tool to help determine if one HTML tag can be included in another HTML tag
