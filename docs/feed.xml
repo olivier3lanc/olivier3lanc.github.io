@@ -3,17 +3,49 @@
     <title>Olivier 3lanc</title>
     <subtitle>Développeur front-end hybride UI et UX</subtitle>
     <link href="feed.xml" rel="self" />
-    <link href="https://olivier3lanc.me/feed.xml" />
-    <updated>2026-10-27T00:00:00Z</updated>
-    <id>https://olivier3lanc.me/feed.xml</id>
+    <link href="/feed.xml" />
+    <updated>2026-11-26T00:00:00Z</updated>
+    <id>/feed.xml</id>
     <author>
         <name>Olivier 3lanc</name>
     </author>
-        <entry>
+        <entry xml:lang="en">
+            <title>Frontend Links November 2026</title>
+            <link href="//blog/2026-11-new-frontend-links-november-2027/" />
+            <updated>2026-11-26T00:00:00Z</updated>
+            <id>//blog/2026-11-new-frontend-links-november-2027/</id>
+            <author>
+                <name>Olivier 3lanc</name>
+            </author>
+            <content type="html">
+                
+                    &lt;img src=&quot;https://og-image.vercel.app/**Frontend%20Links%20**November%202026.png?theme=dark&amp;md=1&amp;fontFamily=source-sans-pro&amp;fontSize=100px&quot; alt=&quot;Frontend Links November 2026&quot;&gt;
+                &lt;h2&gt;Tools&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://pixemboss.com/&quot;&gt;pixemboss&lt;/a&gt; Free in-browser pixel and voxel editor: draw pixel shapes with depth or sculpt voxels, and export clean low-poly 3D models - GLB, FBX, OBJ, VOX, sprite sheets and more.&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://goxel.xyz/&quot;&gt;GOXEL&lt;/a&gt; Open Source Voxel Editor for Windows, Mac, Linux, iOS, and Android.&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://doory.art/&quot;&gt;Design anything. Free. No sign-up to start&lt;/a&gt; Doory is a free, open-source design platform. Make social posts, slides, posters and logos in your browser — start instantly, no account needed.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Learning&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://stephcraft.net/docs/meta&quot;&gt;HTML Meta Tags &amp;amp; SEO Guide&lt;/a&gt; A comprehensive guide to configuring meta tags, Open Graph protocols, and Twitter cards for modern web applications and developer documentation.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Font&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://allo.joshpuckett.me/&quot;&gt;Allo, your friendly neighborhood font&lt;/a&gt; Allo is a free, friendly open source font family with full variable weights, roundness axis, optical size, real obliques, icons, contextual and stylistic alternatives, and support for 70+ languages.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Fun&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://names.color.pizza/&quot;&gt;Color Names — 32,004 colors, named by people&lt;/a&gt; Wander through 32,004 color names, each one chosen by a person: a space of color cards, each hanging where its color is. Free, MIT-licensed.&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://postcardroads.com/&quot;&gt;Postcard Roads&lt;/a&gt; Drive anywhere in France, on its real roads. A free game in your browser: pick a place, or type any address, and go.&lt;/li&gt;
+&lt;/ul&gt;
+</content>
+        </entry>
+        <entry xml:lang="en">
             <title>Frontend Links October 2026</title>
-            <link href="https://olivier3lanc.me/blog/2026-10-new-frontend-links-october-2026/" />
+            <link href="//blog/2026-10-new-frontend-links-october-2026/" />
             <updated>2026-10-27T00:00:00Z</updated>
-            <id>https://olivier3lanc.me/blog/2026-10-new-frontend-links-october-2026/</id>
+            <id>//blog/2026-10-new-frontend-links-october-2026/</id>
             <author>
                 <name>Olivier 3lanc</name>
             </author>
@@ -53,11 +85,11 @@
 &lt;/ul&gt;
 </content>
         </entry>
-        <entry>
+        <entry xml:lang="en">
             <title>Frontend Links September 2026</title>
-            <link href="https://olivier3lanc.me/blog/2026-09-new-frontend-links-september-2026/" />
+            <link href="//blog/2026-09-new-frontend-links-september-2026/" />
             <updated>2026-09-09T00:00:00Z</updated>
-            <id>https://olivier3lanc.me/blog/2026-09-new-frontend-links-september-2026/</id>
+            <id>//blog/2026-09-new-frontend-links-september-2026/</id>
             <author>
                 <name>Olivier 3lanc</name>
             </author>
@@ -102,11 +134,11 @@
 &lt;/ul&gt;
 </content>
         </entry>
-        <entry>
+        <entry xml:lang="en">
             <title>Frontend Links July 2026</title>
-            <link href="https://olivier3lanc.me/blog/2026-07-new-frontend-links-july-2026/" />
+            <link href="//blog/2026-07-new-frontend-links-july-2026/" />
             <updated>2026-07-21T00:00:00Z</updated>
-            <id>https://olivier3lanc.me/blog/2026-07-new-frontend-links-july-2026/</id>
+            <id>//blog/2026-07-new-frontend-links-july-2026/</id>
             <author>
                 <name>Olivier 3lanc</name>
             </author>
@@ -128,11 +160,11 @@
 &lt;/ul&gt;
 </content>
         </entry>
-        <entry>
+        <entry xml:lang="en">
             <title>Frontend Links June 2026</title>
-            <link href="https://olivier3lanc.me/blog/2026-06-new-frontend-links-june-2026/" />
+            <link href="//blog/2026-06-new-frontend-links-june-2026/" />
             <updated>2026-06-11T00:00:00Z</updated>
-            <id>https://olivier3lanc.me/blog/2026-06-new-frontend-links-june-2026/</id>
+            <id>//blog/2026-06-new-frontend-links-june-2026/</id>
             <author>
                 <name>Olivier 3lanc</name>
             </author>
@@ -172,11 +204,11 @@ A commercial veneer glued on top of it is.&lt;/li&gt;
 &lt;/ul&gt;
 </content>
         </entry>
-        <entry>
+        <entry xml:lang="en">
             <title>Frontend Links May 2026</title>
-            <link href="https://olivier3lanc.me/blog/2026-05-new-frontend-links-may-2026/" />
+            <link href="//blog/2026-05-new-frontend-links-may-2026/" />
             <updated>2026-05-07T00:00:00Z</updated>
-            <id>https://olivier3lanc.me/blog/2026-05-new-frontend-links-may-2026/</id>
+            <id>//blog/2026-05-new-frontend-links-may-2026/</id>
             <author>
                 <name>Olivier 3lanc</name>
             </author>
@@ -211,11 +243,11 @@ A commercial veneer glued on top of it is.&lt;/li&gt;
 &lt;/ul&gt;
 </content>
         </entry>
-        <entry>
+        <entry xml:lang="en">
             <title>Frontend Links April 2026</title>
-            <link href="https://olivier3lanc.me/blog/2026-04-new-frontend-links-april-2026/" />
+            <link href="//blog/2026-04-new-frontend-links-april-2026/" />
             <updated>2026-04-05T00:00:00Z</updated>
-            <id>https://olivier3lanc.me/blog/2026-04-new-frontend-links-april-2026/</id>
+            <id>//blog/2026-04-new-frontend-links-april-2026/</id>
             <author>
                 <name>Olivier 3lanc</name>
             </author>
@@ -240,11 +272,11 @@ A commercial veneer glued on top of it is.&lt;/li&gt;
 &lt;/ul&gt;
 </content>
         </entry>
-        <entry>
+        <entry xml:lang="en">
             <title>Frontend Links March 2026</title>
-            <link href="https://olivier3lanc.me/blog/2026-03-new-frontend-links-march-2026/" />
+            <link href="//blog/2026-03-new-frontend-links-march-2026/" />
             <updated>2026-03-23T00:00:00Z</updated>
-            <id>https://olivier3lanc.me/blog/2026-03-new-frontend-links-march-2026/</id>
+            <id>//blog/2026-03-new-frontend-links-march-2026/</id>
             <author>
                 <name>Olivier 3lanc</name>
             </author>
@@ -282,11 +314,11 @@ A commercial veneer glued on top of it is.&lt;/li&gt;
 &lt;/ul&gt;
 </content>
         </entry>
-        <entry>
+        <entry xml:lang="en">
             <title>Frontend Links February 2026</title>
-            <link href="https://olivier3lanc.me/blog/2026-02-new-frontend-links-february-2026/" />
+            <link href="//blog/2026-02-new-frontend-links-february-2026/" />
             <updated>2026-02-18T00:00:00Z</updated>
-            <id>https://olivier3lanc.me/blog/2026-02-new-frontend-links-february-2026/</id>
+            <id>//blog/2026-02-new-frontend-links-february-2026/</id>
             <author>
                 <name>Olivier 3lanc</name>
             </author>
@@ -320,11 +352,11 @@ A commercial veneer glued on top of it is.&lt;/li&gt;
 &lt;/ul&gt;
 </content>
         </entry>
-        <entry>
+        <entry xml:lang="en">
             <title>Frontend Links January 2026</title>
-            <link href="https://olivier3lanc.me/blog/2026-01-new-frontend-links-january-2026/" />
+            <link href="//blog/2026-01-new-frontend-links-january-2026/" />
             <updated>2026-01-23T00:00:00Z</updated>
-            <id>https://olivier3lanc.me/blog/2026-01-new-frontend-links-january-2026/</id>
+            <id>//blog/2026-01-new-frontend-links-january-2026/</id>
             <author>
                 <name>Olivier 3lanc</name>
             </author>
@@ -360,11 +392,11 @@ A commercial veneer glued on top of it is.&lt;/li&gt;
 &lt;/aside&gt;&lt;p&gt;&lt;/p&gt;
 </content>
         </entry>
-        <entry>
+        <entry xml:lang="en">
             <title>Frontend Links December 2025</title>
-            <link href="https://olivier3lanc.me/blog/2025-12-new-frontend-links-december-2025/" />
+            <link href="//blog/2025-12-new-frontend-links-december-2025/" />
             <updated>2025-12-21T00:00:00Z</updated>
-            <id>https://olivier3lanc.me/blog/2025-12-new-frontend-links-december-2025/</id>
+            <id>//blog/2025-12-new-frontend-links-december-2025/</id>
             <author>
                 <name>Olivier 3lanc</name>
             </author>
@@ -393,11 +425,11 @@ A commercial veneer glued on top of it is.&lt;/li&gt;
 &lt;/ul&gt;
 </content>
         </entry>
-        <entry>
+        <entry xml:lang="en">
             <title>Frontend Links November 2025</title>
-            <link href="https://olivier3lanc.me/blog/2025-11-new-frontend-links-november-2025/" />
+            <link href="//blog/2025-11-new-frontend-links-november-2025/" />
             <updated>2025-11-15T00:00:00Z</updated>
-            <id>https://olivier3lanc.me/blog/2025-11-new-frontend-links-november-2025/</id>
+            <id>//blog/2025-11-new-frontend-links-november-2025/</id>
             <author>
                 <name>Olivier 3lanc</name>
             </author>
@@ -427,11 +459,11 @@ A commercial veneer glued on top of it is.&lt;/li&gt;
 &lt;/ul&gt;
 </content>
         </entry>
-        <entry>
+        <entry xml:lang="en">
             <title>Frontend Links October 2025</title>
-            <link href="https://olivier3lanc.me/blog/2025-10-new-frontend-links-october-2025/" />
+            <link href="//blog/2025-10-new-frontend-links-october-2025/" />
             <updated>2025-10-03T00:00:00Z</updated>
-            <id>https://olivier3lanc.me/blog/2025-10-new-frontend-links-october-2025/</id>
+            <id>//blog/2025-10-new-frontend-links-october-2025/</id>
             <author>
                 <name>Olivier 3lanc</name>
             </author>
@@ -466,11 +498,11 @@ A commercial veneer glued on top of it is.&lt;/li&gt;
 &lt;/ul&gt;
 </content>
         </entry>
-        <entry>
+        <entry xml:lang="en">
             <title>Frontend Links September 2025</title>
-            <link href="https://olivier3lanc.me/blog/2025-09-new-frontend-links-september-2025/" />
+            <link href="//blog/2025-09-new-frontend-links-september-2025/" />
             <updated>2025-09-12T00:00:00Z</updated>
-            <id>https://olivier3lanc.me/blog/2025-09-new-frontend-links-september-2025/</id>
+            <id>//blog/2025-09-new-frontend-links-september-2025/</id>
             <author>
                 <name>Olivier 3lanc</name>
             </author>
@@ -500,11 +532,11 @@ A commercial veneer glued on top of it is.&lt;/li&gt;
 &lt;/ul&gt;
 </content>
         </entry>
-        <entry>
+        <entry xml:lang="en">
             <title>Upscayl examples with old photos</title>
-            <link href="https://olivier3lanc.me/blog/upscayl-models-comparisons-with-old-photos/" />
+            <link href="//blog/upscayl-models-comparisons-with-old-photos/" />
             <updated>2025-09-01T00:00:00Z</updated>
-            <id>https://olivier3lanc.me/blog/upscayl-models-comparisons-with-old-photos/</id>
+            <id>//blog/upscayl-models-comparisons-with-old-photos/</id>
             <author>
                 <name>Olivier 3lanc</name>
             </author>
@@ -527,20 +559,20 @@ A commercial veneer glued on top of it is.&lt;/li&gt;
 &lt;li&gt;&lt;code&gt;4xLSDIRplusC&lt;/code&gt;&lt;/li&gt;
 &lt;li&gt;&lt;code&gt;4xNMKD-Superscale-SP_178000_G&lt;/code&gt;: NMKD Superscale - Perfect upscaling of clean (artifact-free) real-world images.&lt;/li&gt;
 &lt;/ul&gt;
-&lt;script src=&quot;https://olivier3lanc.me/assets/js/image-compare-viewer.min.js&quot;&gt;&lt;/script&gt;
-&lt;link rel=&quot;stylesheet&quot; href=&quot;https://olivier3lanc.me/assets/css/image-compare-viewer.min.css&quot;&gt;
+&lt;script src=&quot;/assets/js/image-compare-viewer.min.js&quot;&gt;&lt;/script&gt;
+&lt;link rel=&quot;stylesheet&quot; href=&quot;/assets/css/image-compare-viewer.min.css&quot;&gt;
 &lt;p&gt;&lt;/p&gt;&lt;h2&gt;Roselend 1 with upscayl-standard&lt;/h2&gt;
 &lt;figure class=&quot;wide&quot;&gt;
 &lt;div class=&quot;image-compare w-100&quot;&gt;
-&lt;img src=&quot;https://olivier3lanc.me/assets/img/upscayl/R4.jpg&quot; alt=&quot;before Upscayl&quot; loading=&quot;lazy&quot;&gt;
-&lt;img src=&quot;https://olivier3lanc.me/assets/img/upscayl/R4_upscayl_4x_upscayl-standard-4x.avif&quot; alt=&quot;after Upscayl model: upscayl-standard 4x&quot; loading=&quot;lazy&quot;&gt;
+&lt;img src=&quot;/assets/img/upscayl/R4.jpg&quot; alt=&quot;before Upscayl&quot; loading=&quot;lazy&quot;&gt;
+&lt;img src=&quot;/assets/img/upscayl/R4_upscayl_4x_upscayl-standard-4x.avif&quot; alt=&quot;after Upscayl model: upscayl-standard 4x&quot; loading=&quot;lazy&quot;&gt;
 &lt;/div&gt;
 &lt;figcaption&gt;
 Roselend 1 with upscayl model: upscayl-standard 4x -
-&lt;a href=&quot;https://olivier3lanc.me/assets/img/upscayl/R4.jpg&quot; target=&quot;_blank&quot; title=&quot;Open source file in a new tab&quot;&gt;
+&lt;a href=&quot;/assets/img/upscayl/R4.jpg&quot; target=&quot;_blank&quot; title=&quot;Open source file in a new tab&quot;&gt;
 Original file
 &lt;/a&gt; 
-&lt;a href=&quot;https://olivier3lanc.me/assets/img/upscayl/R4_upscayl_4x_upscayl-standard-4x.avif&quot; class=&quot;btn btn-primary-light&quot; target=&quot;_blank&quot; title=&quot;Open upscaled file in a new tab&quot;&gt;
+&lt;a href=&quot;/assets/img/upscayl/R4_upscayl_4x_upscayl-standard-4x.avif&quot; class=&quot;btn btn-primary-light&quot; target=&quot;_blank&quot; title=&quot;Open upscaled file in a new tab&quot;&gt;
 Upscaled file
 &lt;/a&gt;
 &lt;/figcaption&gt;
@@ -548,15 +580,15 @@ Upscaled file
 &lt;p&gt;&lt;/p&gt;&lt;h2&gt;Roselend 1 with upscayl-lite&lt;/h2&gt;
 &lt;figure class=&quot;wide&quot;&gt;
 &lt;div class=&quot;image-compare w-100&quot;&gt;
-&lt;img src=&quot;https://olivier3lanc.me/assets/img/upscayl/R4.jpg&quot; alt=&quot;before Upscayl&quot; loading=&quot;lazy&quot;&gt;
-&lt;img src=&quot;https://olivier3lanc.me/assets/img/upscayl/R4_upscayl_4x_upscayl-lite-4x.avif&quot; alt=&quot;after Upscayl model: upscayl-lite 4x&quot; loading=&quot;lazy&quot;&gt;
+&lt;img src=&quot;/assets/img/upscayl/R4.jpg&quot; alt=&quot;before Upscayl&quot; loading=&quot;lazy&quot;&gt;
+&lt;img src=&quot;/assets/img/upscayl/R4_upscayl_4x_upscayl-lite-4x.avif&quot; alt=&quot;after Upscayl model: upscayl-lite 4x&quot; loading=&quot;lazy&quot;&gt;
 &lt;/div&gt;
 &lt;figcaption&gt;
 Roselend 1 with upscayl model: upscayl-lite 4x -
-&lt;a href=&quot;https://olivier3lanc.me/assets/img/upscayl/R4.jpg&quot; target=&quot;_blank&quot; title=&quot;Open source file in a new tab&quot;&gt;
+&lt;a href=&quot;/assets/img/upscayl/R4.jpg&quot; target=&quot;_blank&quot; title=&quot;Open source file in a new tab&quot;&gt;
 Original file
 &lt;/a&gt; 
-&lt;a href=&quot;https://olivier3lanc.me/assets/img/upscayl/R4_upscayl_4x_upscayl-lite-4x.avif&quot; class=&quot;btn btn-primary-light&quot; target=&quot;_blank&quot; title=&quot;Open upscaled file in a new tab&quot;&gt;
+&lt;a href=&quot;/assets/img/upscayl/R4_upscayl_4x_upscayl-lite-4x.avif&quot; class=&quot;btn btn-primary-light&quot; target=&quot;_blank&quot; title=&quot;Open upscaled file in a new tab&quot;&gt;
 Upscaled file
 &lt;/a&gt;
 &lt;/figcaption&gt;
@@ -564,15 +596,15 @@ Upscaled file
 &lt;p&gt;&lt;/p&gt;&lt;h2&gt;Roselend 1 with high-fidelity&lt;/h2&gt;
 &lt;figure class=&quot;wide&quot;&gt;
 &lt;div class=&quot;image-compare w-100&quot;&gt;
-&lt;img src=&quot;https://olivier3lanc.me/assets/img/upscayl/R4.jpg&quot; alt=&quot;before Upscayl&quot; loading=&quot;lazy&quot;&gt;
-&lt;img src=&quot;https://olivier3lanc.me/assets/img/upscayl/R4_upscayl_4x_high-fidelity-4x.avif&quot; alt=&quot;after Upscayl model: high-fidelity 4x&quot; loading=&quot;lazy&quot;&gt;
+&lt;img src=&quot;/assets/img/upscayl/R4.jpg&quot; alt=&quot;before Upscayl&quot; loading=&quot;lazy&quot;&gt;
+&lt;img src=&quot;/assets/img/upscayl/R4_upscayl_4x_high-fidelity-4x.avif&quot; alt=&quot;after Upscayl model: high-fidelity 4x&quot; loading=&quot;lazy&quot;&gt;
 &lt;/div&gt;
 &lt;figcaption&gt;
 Roselend 1 with upscayl model: high-fidelity 4x -
-&lt;a href=&quot;https://olivier3lanc.me/assets/img/upscayl/R4.jpg&quot; target=&quot;_blank&quot; title=&quot;Open source file in a new tab&quot;&gt;
+&lt;a href=&quot;/assets/img/upscayl/R4.jpg&quot; target=&quot;_blank&quot; title=&quot;Open source file in a new tab&quot;&gt;
 Original file
 &lt;/a&gt; 
-&lt;a href=&quot;https://olivier3lanc.me/assets/img/upscayl/R4_upscayl_4x_high-fidelity-4x.avif&quot; class=&quot;btn btn-primary-light&quot; target=&quot;_blank&quot; title=&quot;Open upscaled file in a new tab&quot;&gt;
+&lt;a href=&quot;/assets/img/upscayl/R4_upscayl_4x_high-fidelity-4x.avif&quot; class=&quot;btn btn-primary-light&quot; target=&quot;_blank&quot; title=&quot;Open upscaled file in a new tab&quot;&gt;
 Upscaled file
 &lt;/a&gt;
 &lt;/figcaption&gt;
@@ -580,15 +612,15 @@ Upscaled file
 &lt;p&gt;&lt;/p&gt;&lt;h2&gt;Roselend 1 with remacri&lt;/h2&gt;
 &lt;figure class=&quot;wide&quot;&gt;
 &lt;div class=&quot;image-compare w-100&quot;&gt;
-&lt;img src=&quot;https://olivier3lanc.me/assets/img/upscayl/R4.jpg&quot; alt=&quot;before Upscayl&quot; loading=&quot;lazy&quot;&gt;
-&lt;img src=&quot;https://olivier3lanc.me/assets/img/upscayl/R4_upscayl_4x_remacri-4x.avif&quot; alt=&quot;after Upscayl model: remacri 4x&quot; loading=&quot;lazy&quot;&gt;
+&lt;img src=&quot;/assets/img/upscayl/R4.jpg&quot; alt=&quot;before Upscayl&quot; loading=&quot;lazy&quot;&gt;
+&lt;img src=&quot;/assets/img/upscayl/R4_upscayl_4x_remacri-4x.avif&quot; alt=&quot;after Upscayl model: remacri 4x&quot; loading=&quot;lazy&quot;&gt;
 &lt;/div&gt;
 &lt;figcaption&gt;
 Roselend 1 with upscayl model: remacri 4x -
-&lt;a href=&quot;https://olivier3lanc.me/assets/img/upscayl/R4.jpg&quot; target=&quot;_blank&quot; title=&quot;Open source file in a new tab&quot;&gt;
+&lt;a href=&quot;/assets/img/upscayl/R4.jpg&quot; target=&quot;_blank&quot; title=&quot;Open source file in a new tab&quot;&gt;
 Original file
 &lt;/a&gt; 
-&lt;a href=&quot;https://olivier3lanc.me/assets/img/upscayl/R4_upscayl_4x_remacri-4x.avif&quot; class=&quot;btn btn-primary-light&quot; target=&quot;_blank&quot; title=&quot;Open upscaled file in a new tab&quot;&gt;
+&lt;a href=&quot;/assets/img/upscayl/R4_upscayl_4x_remacri-4x.avif&quot; class=&quot;btn btn-primary-light&quot; target=&quot;_blank&quot; title=&quot;Open upscaled file in a new tab&quot;&gt;
 Upscaled file
 &lt;/a&gt;
 &lt;/figcaption&gt;
@@ -596,15 +628,15 @@ Upscaled file
 &lt;p&gt;&lt;/p&gt;&lt;h2&gt;Roselend 1 with ultramix-balanced&lt;/h2&gt;
 &lt;figure class=&quot;wide&quot;&gt;
 &lt;div class=&quot;image-compare w-100&quot;&gt;
-&lt;img src=&quot;https://olivier3lanc.me/assets/img/upscayl/R4.jpg&quot; alt=&quot;before Upscayl&quot; loading=&quot;lazy&quot;&gt;
-&lt;img src=&quot;https://olivier3lanc.me/assets/img/upscayl/R4_upscayl_4x_ultramix-balanced-4x.avif&quot; alt=&quot;after Upscayl model: ultramix-balanced 4x&quot; loading=&quot;lazy&quot;&gt;
+&lt;img src=&quot;/assets/img/upscayl/R4.jpg&quot; alt=&quot;before Upscayl&quot; loading=&quot;lazy&quot;&gt;
+&lt;img src=&quot;/assets/img/upscayl/R4_upscayl_4x_ultramix-balanced-4x.avif&quot; alt=&quot;after Upscayl model: ultramix-balanced 4x&quot; loading=&quot;lazy&quot;&gt;
 &lt;/div&gt;
 &lt;figcaption&gt;
 Roselend 1 with upscayl model: ultramix-balanced 4x -
-&lt;a href=&quot;https://olivier3lanc.me/assets/img/upscayl/R4.jpg&quot; target=&quot;_blank&quot; title=&quot;Open source file in a new tab&quot;&gt;
+&lt;a href=&quot;/assets/img/upscayl/R4.jpg&quot; target=&quot;_blank&quot; title=&quot;Open source file in a new tab&quot;&gt;
 Original file
 &lt;/a&gt; 
-&lt;a href=&quot;https://olivier3lanc.me/assets/img/upscayl/R4_upscayl_4x_ultramix-balanced-4x.avif&quot; class=&quot;btn btn-primary-light&quot; target=&quot;_blank&quot; title=&quot;Open upscaled file in a new tab&quot;&gt;
+&lt;a href=&quot;/assets/img/upscayl/R4_upscayl_4x_ultramix-balanced-4x.avif&quot; class=&quot;btn btn-primary-light&quot; target=&quot;_blank&quot; title=&quot;Open upscaled file in a new tab&quot;&gt;
 Upscaled file
 &lt;/a&gt;
 &lt;/figcaption&gt;
@@ -612,15 +644,15 @@ Upscaled file
 &lt;p&gt;&lt;/p&gt;&lt;h2&gt;Roselend 1 with ultrasharp&lt;/h2&gt;
 &lt;figure class=&quot;wide&quot;&gt;
 &lt;div class=&quot;image-compare w-100&quot;&gt;
-&lt;img src=&quot;https://olivier3lanc.me/assets/img/upscayl/R4.jpg&quot; alt=&quot;before Upscayl&quot; loading=&quot;lazy&quot;&gt;
-&lt;img src=&quot;https://olivier3lanc.me/assets/img/upscayl/R4_upscayl_4x_ultrasharp-4x.avif&quot; alt=&quot;after Upscayl model: ultrasharp 4x&quot; loading=&quot;lazy&quot;&gt;
+&lt;img src=&quot;/assets/img/upscayl/R4.jpg&quot; alt=&quot;before Upscayl&quot; loading=&quot;lazy&quot;&gt;
+&lt;img src=&quot;/assets/img/upscayl/R4_upscayl_4x_ultrasharp-4x.avif&quot; alt=&quot;after Upscayl model: ultrasharp 4x&quot; loading=&quot;lazy&quot;&gt;
 &lt;/div&gt;
 &lt;figcaption&gt;
 Roselend 1 with upscayl model: ultrasharp 4x -
-&lt;a href=&quot;https://olivier3lanc.me/assets/img/upscayl/R4.jpg&quot; target=&quot;_blank&quot; title=&quot;Open source file in a new tab&quot;&gt;
+&lt;a href=&quot;/assets/img/upscayl/R4.jpg&quot; target=&quot;_blank&quot; title=&quot;Open source file in a new tab&quot;&gt;
 Original file
 &lt;/a&gt; 
-&lt;a href=&quot;https://olivier3lanc.me/assets/img/upscayl/R4_upscayl_4x_ultrasharp-4x.avif&quot; class=&quot;btn btn-primary-light&quot; target=&quot;_blank&quot; title=&quot;Open upscaled file in a new tab&quot;&gt;
+&lt;a href=&quot;/assets/img/upscayl/R4_upscayl_4x_ultrasharp-4x.avif&quot; class=&quot;btn btn-primary-light&quot; target=&quot;_blank&quot; title=&quot;Open upscaled file in a new tab&quot;&gt;
 Upscaled file
 &lt;/a&gt;
 &lt;/figcaption&gt;
@@ -628,15 +660,15 @@ Upscaled file
 &lt;p&gt;&lt;/p&gt;&lt;h2&gt;Roselend 1 with digital-art&lt;/h2&gt;
 &lt;figure class=&quot;wide&quot;&gt;
 &lt;div class=&quot;image-compare w-100&quot;&gt;
-&lt;img src=&quot;https://olivier3lanc.me/assets/img/upscayl/R4.jpg&quot; alt=&quot;before Upscayl&quot; loading=&quot;lazy&quot;&gt;
-&lt;img src=&quot;https://olivier3lanc.me/assets/img/upscayl/R4_upscayl_4x_digital-art-4x.avif&quot; alt=&quot;after Upscayl model: digital-art 4x&quot; loading=&quot;lazy&quot;&gt;
+&lt;img src=&quot;/assets/img/upscayl/R4.jpg&quot; alt=&quot;before Upscayl&quot; loading=&quot;lazy&quot;&gt;
+&lt;img src=&quot;/assets/img/upscayl/R4_upscayl_4x_digital-art-4x.avif&quot; alt=&quot;after Upscayl model: digital-art 4x&quot; loading=&quot;lazy&quot;&gt;
 &lt;/div&gt;
 &lt;figcaption&gt;
 Roselend 1 with upscayl model: digital-art 4x -
-&lt;a href=&quot;https://olivier3lanc.me/assets/img/upscayl/R4.jpg&quot; target=&quot;_blank&quot; title=&quot;Open source file in a new tab&quot;&gt;
+&lt;a href=&quot;/assets/img/upscayl/R4.jpg&quot; target=&quot;_blank&quot; title=&quot;Open source file in a new tab&quot;&gt;
 Original file
 &lt;/a&gt; 
-&lt;a href=&quot;https://olivier3lanc.me/assets/img/upscayl/R4_upscayl_4x_digital-art-4x.avif&quot; class=&quot;btn btn-primary-light&quot; target=&quot;_blank&quot; title=&quot;Open upscaled file in a new tab&quot;&gt;
+&lt;a href=&quot;/assets/img/upscayl/R4_upscayl_4x_digital-art-4x.avif&quot; class=&quot;btn btn-primary-light&quot; target=&quot;_blank&quot; title=&quot;Open upscaled file in a new tab&quot;&gt;
 Upscaled file
 &lt;/a&gt;
 &lt;/figcaption&gt;
@@ -644,15 +676,15 @@ Upscaled file
 &lt;p&gt;&lt;/p&gt;&lt;h2&gt;Roselend 1 with LSDIRplusC&lt;/h2&gt;
 &lt;figure class=&quot;wide&quot;&gt;
 &lt;div class=&quot;image-compare w-100&quot;&gt;
-&lt;img src=&quot;https://olivier3lanc.me/assets/img/upscayl/R4.jpg&quot; alt=&quot;before Upscayl&quot; loading=&quot;lazy&quot;&gt;
-&lt;img src=&quot;https://olivier3lanc.me/assets/img/upscayl/R4_upscayl_4x_LSDIRplusC-4x.avif&quot; alt=&quot;after Upscayl model: LSDIRplusC 4x&quot; loading=&quot;lazy&quot;&gt;
+&lt;img src=&quot;/assets/img/upscayl/R4.jpg&quot; alt=&quot;before Upscayl&quot; loading=&quot;lazy&quot;&gt;
+&lt;img src=&quot;/assets/img/upscayl/R4_upscayl_4x_LSDIRplusC-4x.avif&quot; alt=&quot;after Upscayl model: LSDIRplusC 4x&quot; loading=&quot;lazy&quot;&gt;
 &lt;/div&gt;
 &lt;figcaption&gt;
 Roselend 1 with upscayl model: LSDIRplusC 4x -
-&lt;a href=&quot;https://olivier3lanc.me/assets/img/upscayl/R4.jpg&quot; target=&quot;_blank&quot; title=&quot;Open source file in a new tab&quot;&gt;
+&lt;a href=&quot;/assets/img/upscayl/R4.jpg&quot; target=&quot;_blank&quot; title=&quot;Open source file in a new tab&quot;&gt;
 Original file
 &lt;/a&gt; 
-&lt;a href=&quot;https://olivier3lanc.me/assets/img/upscayl/R4_upscayl_4x_LSDIRplusC-4x.avif&quot; class=&quot;btn btn-primary-light&quot; target=&quot;_blank&quot; title=&quot;Open upscaled file in a new tab&quot;&gt;
+&lt;a href=&quot;/assets/img/upscayl/R4_upscayl_4x_LSDIRplusC-4x.avif&quot; class=&quot;btn btn-primary-light&quot; target=&quot;_blank&quot; title=&quot;Open upscaled file in a new tab&quot;&gt;
 Upscaled file
 &lt;/a&gt;
 &lt;/figcaption&gt;
@@ -660,15 +692,15 @@ Upscaled file
 &lt;p&gt;&lt;/p&gt;&lt;h2&gt;Roselend 1 with NMKD-Superscale-SP_178000_G&lt;/h2&gt;
 &lt;figure class=&quot;wide&quot;&gt;
 &lt;div class=&quot;image-compare w-100&quot;&gt;
-&lt;img src=&quot;https://olivier3lanc.me/assets/img/upscayl/R4.jpg&quot; alt=&quot;before Upscayl&quot; loading=&quot;lazy&quot;&gt;
-&lt;img src=&quot;https://olivier3lanc.me/assets/img/upscayl/R4_upscayl_4x_NMKD-Superscale-SP_178000_G-4x.avif&quot; alt=&quot;after Upscayl model: NMKD-Superscale-SP_178000_G 4x&quot; loading=&quot;lazy&quot;&gt;
+&lt;img src=&quot;/assets/img/upscayl/R4.jpg&quot; alt=&quot;before Upscayl&quot; loading=&quot;lazy&quot;&gt;
+&lt;img src=&quot;/assets/img/upscayl/R4_upscayl_4x_NMKD-Superscale-SP_178000_G-4x.avif&quot; alt=&quot;after Upscayl model: NMKD-Superscale-SP_178000_G 4x&quot; loading=&quot;lazy&quot;&gt;
 &lt;/div&gt;
 &lt;figcaption&gt;
 Roselend 1 with upscayl model: NMKD-Superscale-SP_178000_G 4x -
-&lt;a href=&quot;https://olivier3lanc.me/assets/img/upscayl/R4.jpg&quot; target=&quot;_blank&quot; title=&quot;Open source file in a new tab&quot;&gt;
+&lt;a href=&quot;/assets/img/upscayl/R4.jpg&quot; target=&quot;_blank&quot; title=&quot;Open source file in a new tab&quot;&gt;
 Original file
 &lt;/a&gt; 
-&lt;a href=&quot;https://olivier3lanc.me/assets/img/upscayl/R4_upscayl_4x_NMKD-Superscale-SP_178000_G-4x.avif&quot; class=&quot;btn btn-primary-light&quot; target=&quot;_blank&quot; title=&quot;Open upscaled file in a new tab&quot;&gt;
+&lt;a href=&quot;/assets/img/upscayl/R4_upscayl_4x_NMKD-Superscale-SP_178000_G-4x.avif&quot; class=&quot;btn btn-primary-light&quot; target=&quot;_blank&quot; title=&quot;Open upscaled file in a new tab&quot;&gt;
 Upscaled file
 &lt;/a&gt;
 &lt;/figcaption&gt;
@@ -676,15 +708,15 @@ Upscaled file
 &lt;p&gt;&lt;/p&gt;&lt;h2&gt;Roselend 2 with upscayl-standard&lt;/h2&gt;
 &lt;figure class=&quot;&quot;&gt;
 &lt;div class=&quot;image-compare w-100&quot;&gt;
-&lt;img src=&quot;https://olivier3lanc.me/assets/img/upscayl/roselend-16.jpg&quot; alt=&quot;before Upscayl&quot; loading=&quot;lazy&quot;&gt;
-&lt;img src=&quot;https://olivier3lanc.me/assets/img/upscayl/roselend-16_upscayl_4x_upscayl-standard-4x.avif&quot; alt=&quot;after Upscayl model: upscayl-standard 4x&quot; loading=&quot;lazy&quot;&gt;
+&lt;img src=&quot;/assets/img/upscayl/roselend-16.jpg&quot; alt=&quot;before Upscayl&quot; loading=&quot;lazy&quot;&gt;
+&lt;img src=&quot;/assets/img/upscayl/roselend-16_upscayl_4x_upscayl-standard-4x.avif&quot; alt=&quot;after Upscayl model: upscayl-standard 4x&quot; loading=&quot;lazy&quot;&gt;
 &lt;/div&gt;
 &lt;figcaption&gt;
 Roselend 2 with upscayl model: upscayl-standard 4x -
-&lt;a href=&quot;https://olivier3lanc.me/assets/img/upscayl/roselend-16.jpg&quot; target=&quot;_blank&quot; title=&quot;Open source file in a new tab&quot;&gt;
+&lt;a href=&quot;/assets/img/upscayl/roselend-16.jpg&quot; target=&quot;_blank&quot; title=&quot;Open source file in a new tab&quot;&gt;
 Original file
 &lt;/a&gt; 
-&lt;a href=&quot;https://olivier3lanc.me/assets/img/upscayl/roselend-16_upscayl_4x_upscayl-standard-4x.avif&quot; class=&quot;btn btn-primary-light&quot; target=&quot;_blank&quot; title=&quot;Open upscaled file in a new tab&quot;&gt;
+&lt;a href=&quot;/assets/img/upscayl/roselend-16_upscayl_4x_upscayl-standard-4x.avif&quot; class=&quot;btn btn-primary-light&quot; target=&quot;_blank&quot; title=&quot;Open upscaled file in a new tab&quot;&gt;
 Upscaled file
 &lt;/a&gt;
 &lt;/figcaption&gt;
@@ -692,15 +724,15 @@ Upscaled file
 &lt;p&gt;&lt;/p&gt;&lt;h2&gt;Roselend 2 with upscayl-lite&lt;/h2&gt;
 &lt;figure class=&quot;&quot;&gt;
 &lt;div class=&quot;image-compare w-100&quot;&gt;
-&lt;img src=&quot;https://olivier3lanc.me/assets/img/upscayl/roselend-16.jpg&quot; alt=&quot;before Upscayl&quot; loading=&quot;lazy&quot;&gt;
-&lt;img src=&quot;https://olivier3lanc.me/assets/img/upscayl/roselend-16_upscayl_4x_upscayl-lite-4x.avif&quot; alt=&quot;after Upscayl model: upscayl-lite 4x&quot; loading=&quot;lazy&quot;&gt;
+&lt;img src=&quot;/assets/img/upscayl/roselend-16.jpg&quot; alt=&quot;before Upscayl&quot; loading=&quot;lazy&quot;&gt;
+&lt;img src=&quot;/assets/img/upscayl/roselend-16_upscayl_4x_upscayl-lite-4x.avif&quot; alt=&quot;after Upscayl model: upscayl-lite 4x&quot; loading=&quot;lazy&quot;&gt;
 &lt;/div&gt;
 &lt;figcaption&gt;
 Roselend 2 with upscayl model: upscayl-lite 4x -
-&lt;a href=&quot;https://olivier3lanc.me/assets/img/upscayl/roselend-16.jpg&quot; target=&quot;_blank&quot; title=&quot;Open source file in a new tab&quot;&gt;
+&lt;a href=&quot;/assets/img/upscayl/roselend-16.jpg&quot; target=&quot;_blank&quot; title=&quot;Open source file in a new tab&quot;&gt;
 Original file
 &lt;/a&gt; 
-&lt;a href=&quot;https://olivier3lanc.me/assets/img/upscayl/roselend-16_upscayl_4x_upscayl-lite-4x.avif&quot; class=&quot;btn btn-primary-light&quot; target=&quot;_blank&quot; title=&quot;Open upscaled file in a new tab&quot;&gt;
+&lt;a href=&quot;/assets/img/upscayl/roselend-16_upscayl_4x_upscayl-lite-4x.avif&quot; class=&quot;btn btn-primary-light&quot; target=&quot;_blank&quot; title=&quot;Open upscaled file in a new tab&quot;&gt;
 Upscaled file
 &lt;/a&gt;
 &lt;/figcaption&gt;
@@ -708,15 +740,15 @@ Upscaled file
 &lt;p&gt;&lt;/p&gt;&lt;h2&gt;Roselend 2 with high-fidelity&lt;/h2&gt;
 &lt;figure class=&quot;&quot;&gt;
 &lt;div class=&quot;image-compare w-100&quot;&gt;
-&lt;img src=&quot;https://olivier3lanc.me/assets/img/upscayl/roselend-16.jpg&quot; alt=&quot;before Upscayl&quot; loading=&quot;lazy&quot;&gt;
-&lt;img src=&quot;https://olivier3lanc.me/assets/img/upscayl/roselend-16_upscayl_4x_high-fidelity-4x.avif&quot; alt=&quot;after Upscayl model: high-fidelity 4x&quot; loading=&quot;lazy&quot;&gt;
+&lt;img src=&quot;/assets/img/upscayl/roselend-16.jpg&quot; alt=&quot;before Upscayl&quot; loading=&quot;lazy&quot;&gt;
+&lt;img src=&quot;/assets/img/upscayl/roselend-16_upscayl_4x_high-fidelity-4x.avif&quot; alt=&quot;after Upscayl model: high-fidelity 4x&quot; loading=&quot;lazy&quot;&gt;
 &lt;/div&gt;
 &lt;figcaption&gt;
 Roselend 2 with upscayl model: high-fidelity 4x -
-&lt;a href=&quot;https://olivier3lanc.me/assets/img/upscayl/roselend-16.jpg&quot; target=&quot;_blank&quot; title=&quot;Open source file in a new tab&quot;&gt;
+&lt;a href=&quot;/assets/img/upscayl/roselend-16.jpg&quot; target=&quot;_blank&quot; title=&quot;Open source file in a new tab&quot;&gt;
 Original file
 &lt;/a&gt; 
-&lt;a href=&quot;https://olivier3lanc.me/assets/img/upscayl/roselend-16_upscayl_4x_high-fidelity-4x.avif&quot; class=&quot;btn btn-primary-light&quot; target=&quot;_blank&quot; title=&quot;Open upscaled file in a new tab&quot;&gt;
+&lt;a href=&quot;/assets/img/upscayl/roselend-16_upscayl_4x_high-fidelity-4x.avif&quot; class=&quot;btn btn-primary-light&quot; target=&quot;_blank&quot; title=&quot;Open upscaled file in a new tab&quot;&gt;
 Upscaled file
 &lt;/a&gt;
 &lt;/figcaption&gt;
@@ -724,15 +756,15 @@ Upscaled file
 &lt;p&gt;&lt;/p&gt;&lt;h2&gt;Roselend 2 with remacri&lt;/h2&gt;
 &lt;figure class=&quot;&quot;&gt;
 &lt;div class=&quot;image-compare w-100&quot;&gt;
-&lt;img src=&quot;https://olivier3lanc.me/assets/img/upscayl/roselend-16.jpg&quot; alt=&quot;before Upscayl&quot; loading=&quot;lazy&quot;&gt;
-&lt;img src=&quot;https://olivier3lanc.me/assets/img/upscayl/roselend-16_upscayl_4x_remacri-4x.avif&quot; alt=&quot;after Upscayl model: remacri 4x&quot; loading=&quot;lazy&quot;&gt;
+&lt;img src=&quot;/assets/img/upscayl/roselend-16.jpg&quot; alt=&quot;before Upscayl&quot; loading=&quot;lazy&quot;&gt;
+&lt;img src=&quot;/assets/img/upscayl/roselend-16_upscayl_4x_remacri-4x.avif&quot; alt=&quot;after Upscayl model: remacri 4x&quot; loading=&quot;lazy&quot;&gt;
 &lt;/div&gt;
 &lt;figcaption&gt;
 Roselend 2 with upscayl model: remacri 4x -
-&lt;a href=&quot;https://olivier3lanc.me/assets/img/upscayl/roselend-16.jpg&quot; target=&quot;_blank&quot; title=&quot;Open source file in a new tab&quot;&gt;
+&lt;a href=&quot;/assets/img/upscayl/roselend-16.jpg&quot; target=&quot;_blank&quot; title=&quot;Open source file in a new tab&quot;&gt;
 Original file
 &lt;/a&gt; 
-&lt;a href=&quot;https://olivier3lanc.me/assets/img/upscayl/roselend-16_upscayl_4x_remacri-4x.avif&quot; class=&quot;btn btn-primary-light&quot; target=&quot;_blank&quot; title=&quot;Open upscaled file in a new tab&quot;&gt;
+&lt;a href=&quot;/assets/img/upscayl/roselend-16_upscayl_4x_remacri-4x.avif&quot; class=&quot;btn btn-primary-light&quot; target=&quot;_blank&quot; title=&quot;Open upscaled file in a new tab&quot;&gt;
 Upscaled file
 &lt;/a&gt;
 &lt;/figcaption&gt;
@@ -740,15 +772,15 @@ Upscaled file
 &lt;p&gt;&lt;/p&gt;&lt;h2&gt;Roselend 2 with ultramix-balanced&lt;/h2&gt;
 &lt;figure class=&quot;&quot;&gt;
 &lt;div class=&quot;image-compare w-100&quot;&gt;
-&lt;img src=&quot;https://olivier3lanc.me/assets/img/upscayl/roselend-16.jpg&quot; alt=&quot;before Upscayl&quot; loading=&quot;lazy&quot;&gt;
-&lt;img src=&quot;https://olivier3lanc.me/assets/img/upscayl/roselend-16_upscayl_4x_ultramix-balanced-4x.avif&quot; alt=&quot;after Upscayl model: ultramix-balanced 4x&quot; loading=&quot;lazy&quot;&gt;
+&lt;img src=&quot;/assets/img/upscayl/roselend-16.jpg&quot; alt=&quot;before Upscayl&quot; loading=&quot;lazy&quot;&gt;
+&lt;img src=&quot;/assets/img/upscayl/roselend-16_upscayl_4x_ultramix-balanced-4x.avif&quot; alt=&quot;after Upscayl model: ultramix-balanced 4x&quot; loading=&quot;lazy&quot;&gt;
 &lt;/div&gt;
 &lt;figcaption&gt;
 Roselend 2 with upscayl model: ultramix-balanced 4x -
-&lt;a href=&quot;https://olivier3lanc.me/assets/img/upscayl/roselend-16.jpg&quot; target=&quot;_blank&quot; title=&quot;Open source file in a new tab&quot;&gt;
+&lt;a href=&quot;/assets/img/upscayl/roselend-16.jpg&quot; target=&quot;_blank&quot; title=&quot;Open source file in a new tab&quot;&gt;
 Original file
 &lt;/a&gt; 
-&lt;a href=&quot;https://olivier3lanc.me/assets/img/upscayl/roselend-16_upscayl_4x_ultramix-balanced-4x.avif&quot; class=&quot;btn btn-primary-light&quot; target=&quot;_blank&quot; title=&quot;Open upscaled file in a new tab&quot;&gt;
+&lt;a href=&quot;/assets/img/upscayl/roselend-16_upscayl_4x_ultramix-balanced-4x.avif&quot; class=&quot;btn btn-primary-light&quot; target=&quot;_blank&quot; title=&quot;Open upscaled file in a new tab&quot;&gt;
 Upscaled file
 &lt;/a&gt;
 &lt;/figcaption&gt;
@@ -756,15 +788,15 @@ Upscaled file
 &lt;p&gt;&lt;/p&gt;&lt;h2&gt;Roselend 2 with ultrasharp&lt;/h2&gt;
 &lt;figure class=&quot;&quot;&gt;
 &lt;div class=&quot;image-compare w-100&quot;&gt;
-&lt;img src=&quot;https://olivier3lanc.me/assets/img/upscayl/roselend-16.jpg&quot; alt=&quot;before Upscayl&quot; loading=&quot;lazy&quot;&gt;
-&lt;img src=&quot;https://olivier3lanc.me/assets/img/upscayl/roselend-16_upscayl_4x_ultrasharp-4x.avif&quot; alt=&quot;after Upscayl model: ultrasharp 4x&quot; loading=&quot;lazy&quot;&gt;
+&lt;img src=&quot;/assets/img/upscayl/roselend-16.jpg&quot; alt=&quot;before Upscayl&quot; loading=&quot;lazy&quot;&gt;
+&lt;img src=&quot;/assets/img/upscayl/roselend-16_upscayl_4x_ultrasharp-4x.avif&quot; alt=&quot;after Upscayl model: ultrasharp 4x&quot; loading=&quot;lazy&quot;&gt;
 &lt;/div&gt;
 &lt;figcaption&gt;
 Roselend 2 with upscayl model: ultrasharp 4x -
-&lt;a href=&quot;https://olivier3lanc.me/assets/img/upscayl/roselend-16.jpg&quot; target=&quot;_blank&quot; title=&quot;Open source file in a new tab&quot;&gt;
+&lt;a href=&quot;/assets/img/upscayl/roselend-16.jpg&quot; target=&quot;_blank&quot; title=&quot;Open source file in a new tab&quot;&gt;
 Original file
 &lt;/a&gt; 
-&lt;a href=&quot;https://olivier3lanc.me/assets/img/upscayl/roselend-16_upscayl_4x_ultrasharp-4x.avif&quot; class=&quot;btn btn-primary-light&quot; target=&quot;_blank&quot; title=&quot;Open upscaled file in a new tab&quot;&gt;
+&lt;a href=&quot;/assets/img/upscayl/roselend-16_upscayl_4x_ultrasharp-4x.avif&quot; class=&quot;btn btn-primary-light&quot; target=&quot;_blank&quot; title=&quot;Open upscaled file in a new tab&quot;&gt;
 Upscaled file
 &lt;/a&gt;
 &lt;/figcaption&gt;
@@ -772,15 +804,15 @@ Upscaled file
 &lt;p&gt;&lt;/p&gt;&lt;h2&gt;Roselend 2 with digital-art&lt;/h2&gt;
 &lt;figure class=&quot;&quot;&gt;
 &lt;div class=&quot;image-compare w-100&quot;&gt;
-&lt;img src=&quot;https://olivier3lanc.me/assets/img/upscayl/roselend-16.jpg&quot; alt=&quot;before Upscayl&quot; loading=&quot;lazy&quot;&gt;
-&lt;img src=&quot;https://olivier3lanc.me/assets/img/upscayl/roselend-16_upscayl_4x_digital-art-4x.avif&quot; alt=&quot;after Upscayl model: digital-art 4x&quot; loading=&quot;lazy&quot;&gt;
+&lt;img src=&quot;/assets/img/upscayl/roselend-16.jpg&quot; alt=&quot;before Upscayl&quot; loading=&quot;lazy&quot;&gt;
+&lt;img src=&quot;/assets/img/upscayl/roselend-16_upscayl_4x_digital-art-4x.avif&quot; alt=&quot;after Upscayl model: digital-art 4x&quot; loading=&quot;lazy&quot;&gt;
 &lt;/div&gt;
 &lt;figcaption&gt;
 Roselend 2 with upscayl model: digital-art 4x -
-&lt;a href=&quot;https://olivier3lanc.me/assets/img/upscayl/roselend-16.jpg&quot; target=&quot;_blank&quot; title=&quot;Open source file in a new tab&quot;&gt;
+&lt;a href=&quot;/assets/img/upscayl/roselend-16.jpg&quot; target=&quot;_blank&quot; title=&quot;Open source file in a new tab&quot;&gt;
 Original file
 &lt;/a&gt; 
-&lt;a href=&quot;https://olivier3lanc.me/assets/img/upscayl/roselend-16_upscayl_4x_digital-art-4x.avif&quot; class=&quot;btn btn-primary-light&quot; target=&quot;_blank&quot; title=&quot;Open upscaled file in a new tab&quot;&gt;
+&lt;a href=&quot;/assets/img/upscayl/roselend-16_upscayl_4x_digital-art-4x.avif&quot; class=&quot;btn btn-primary-light&quot; target=&quot;_blank&quot; title=&quot;Open upscaled file in a new tab&quot;&gt;
 Upscaled file
 &lt;/a&gt;
 &lt;/figcaption&gt;
@@ -788,15 +820,15 @@ Upscaled file
 &lt;p&gt;&lt;/p&gt;&lt;h2&gt;Roselend 2 with LSDIRplusC&lt;/h2&gt;
 &lt;figure class=&quot;&quot;&gt;
 &lt;div class=&quot;image-compare w-100&quot;&gt;
-&lt;img src=&quot;https://olivier3lanc.me/assets/img/upscayl/roselend-16.jpg&quot; alt=&quot;before Upscayl&quot; loading=&quot;lazy&quot;&gt;
-&lt;img src=&quot;https://olivier3lanc.me/assets/img/upscayl/roselend-16_upscayl_4x_LSDIRplusC-4x.avif&quot; alt=&quot;after Upscayl model: LSDIRplusC 4x&quot; loading=&quot;lazy&quot;&gt;
+&lt;img src=&quot;/assets/img/upscayl/roselend-16.jpg&quot; alt=&quot;before Upscayl&quot; loading=&quot;lazy&quot;&gt;
+&lt;img src=&quot;/assets/img/upscayl/roselend-16_upscayl_4x_LSDIRplusC-4x.avif&quot; alt=&quot;after Upscayl model: LSDIRplusC 4x&quot; loading=&quot;lazy&quot;&gt;
 &lt;/div&gt;
 &lt;figcaption&gt;
 Roselend 2 with upscayl model: LSDIRplusC 4x -
-&lt;a href=&quot;https://olivier3lanc.me/assets/img/upscayl/roselend-16.jpg&quot; target=&quot;_blank&quot; title=&quot;Open source file in a new tab&quot;&gt;
+&lt;a href=&quot;/assets/img/upscayl/roselend-16.jpg&quot; target=&quot;_blank&quot; title=&quot;Open source file in a new tab&quot;&gt;
 Original file
 &lt;/a&gt; 
-&lt;a href=&quot;https://olivier3lanc.me/assets/img/upscayl/roselend-16_upscayl_4x_LSDIRplusC-4x.avif&quot; class=&quot;btn btn-primary-light&quot; target=&quot;_blank&quot; title=&quot;Open upscaled file in a new tab&quot;&gt;
+&lt;a href=&quot;/assets/img/upscayl/roselend-16_upscayl_4x_LSDIRplusC-4x.avif&quot; class=&quot;btn btn-primary-light&quot; target=&quot;_blank&quot; title=&quot;Open upscaled file in a new tab&quot;&gt;
 Upscaled file
 &lt;/a&gt;
 &lt;/figcaption&gt;
@@ -804,15 +836,15 @@ Upscaled file
 &lt;p&gt;&lt;/p&gt;&lt;h2&gt;Roselend 2 with NMKD-Superscale-SP_178000_G&lt;/h2&gt;
 &lt;figure class=&quot;&quot;&gt;
 &lt;div class=&quot;image-compare w-100&quot;&gt;
-&lt;img src=&quot;https://olivier3lanc.me/assets/img/upscayl/roselend-16.jpg&quot; alt=&quot;before Upscayl&quot; loading=&quot;lazy&quot;&gt;
-&lt;img src=&quot;https://olivier3lanc.me/assets/img/upscayl/roselend-16_upscayl_4x_NMKD-Superscale-SP_178000_G-4x.avif&quot; alt=&quot;after Upscayl model: NMKD-Superscale-SP_178000_G 4x&quot; loading=&quot;lazy&quot;&gt;
+&lt;img src=&quot;/assets/img/upscayl/roselend-16.jpg&quot; alt=&quot;before Upscayl&quot; loading=&quot;lazy&quot;&gt;
+&lt;img src=&quot;/assets/img/upscayl/roselend-16_upscayl_4x_NMKD-Superscale-SP_178000_G-4x.avif&quot; alt=&quot;after Upscayl model: NMKD-Superscale-SP_178000_G 4x&quot; loading=&quot;lazy&quot;&gt;
 &lt;/div&gt;
 &lt;figcaption&gt;
 Roselend 2 with upscayl model: NMKD-Superscale-SP_178000_G 4x -
-&lt;a href=&quot;https://olivier3lanc.me/assets/img/upscayl/roselend-16.jpg&quot; target=&quot;_blank&quot; title=&quot;Open source file in a new tab&quot;&gt;
+&lt;a href=&quot;/assets/img/upscayl/roselend-16.jpg&quot; target=&quot;_blank&quot; title=&quot;Open source file in a new tab&quot;&gt;
 Original file
 &lt;/a&gt; 
-&lt;a href=&quot;https://olivier3lanc.me/assets/img/upscayl/roselend-16_upscayl_4x_NMKD-Superscale-SP_178000_G-4x.avif&quot; class=&quot;btn btn-primary-light&quot; target=&quot;_blank&quot; title=&quot;Open upscaled file in a new tab&quot;&gt;
+&lt;a href=&quot;/assets/img/upscayl/roselend-16_upscayl_4x_NMKD-Superscale-SP_178000_G-4x.avif&quot; class=&quot;btn btn-primary-light&quot; target=&quot;_blank&quot; title=&quot;Open upscaled file in a new tab&quot;&gt;
 Upscaled file
 &lt;/a&gt;
 &lt;/figcaption&gt;
@@ -820,15 +852,15 @@ Upscaled file
 &lt;p&gt;&lt;/p&gt;&lt;h2&gt;Roselend 3 with upscayl-standard&lt;/h2&gt;
 &lt;figure class=&quot;wide&quot;&gt;
 &lt;div class=&quot;image-compare w-100&quot;&gt;
-&lt;img src=&quot;https://olivier3lanc.me/assets/img/upscayl/roselend-26.jpg&quot; alt=&quot;before Upscayl&quot; loading=&quot;lazy&quot;&gt;
-&lt;img src=&quot;https://olivier3lanc.me/assets/img/upscayl/roselend-26_upscayl_4x_upscayl-standard-4x.avif&quot; alt=&quot;after Upscayl model: upscayl-standard 4x&quot; loading=&quot;lazy&quot;&gt;
+&lt;img src=&quot;/assets/img/upscayl/roselend-26.jpg&quot; alt=&quot;before Upscayl&quot; loading=&quot;lazy&quot;&gt;
+&lt;img src=&quot;/assets/img/upscayl/roselend-26_upscayl_4x_upscayl-standard-4x.avif&quot; alt=&quot;after Upscayl model: upscayl-standard 4x&quot; loading=&quot;lazy&quot;&gt;
 &lt;/div&gt;
 &lt;figcaption&gt;
 Roselend 3 with upscayl model: upscayl-standard 4x -
-&lt;a href=&quot;https://olivier3lanc.me/assets/img/upscayl/roselend-26.jpg&quot; target=&quot;_blank&quot; title=&quot;Open source file in a new tab&quot;&gt;
+&lt;a href=&quot;/assets/img/upscayl/roselend-26.jpg&quot; target=&quot;_blank&quot; title=&quot;Open source file in a new tab&quot;&gt;
 Original file
 &lt;/a&gt; 
-&lt;a href=&quot;https://olivier3lanc.me/assets/img/upscayl/roselend-26_upscayl_4x_upscayl-standard-4x.avif&quot; class=&quot;btn btn-primary-light&quot; target=&quot;_blank&quot; title=&quot;Open upscaled file in a new tab&quot;&gt;
+&lt;a href=&quot;/assets/img/upscayl/roselend-26_upscayl_4x_upscayl-standard-4x.avif&quot; class=&quot;btn btn-primary-light&quot; target=&quot;_blank&quot; title=&quot;Open upscaled file in a new tab&quot;&gt;
 Upscaled file
 &lt;/a&gt;
 &lt;/figcaption&gt;
@@ -836,15 +868,15 @@ Upscaled file
 &lt;p&gt;&lt;/p&gt;&lt;h2&gt;Roselend 3 with upscayl-lite&lt;/h2&gt;
 &lt;figure class=&quot;wide&quot;&gt;
 &lt;div class=&quot;image-compare w-100&quot;&gt;
-&lt;img src=&quot;https://olivier3lanc.me/assets/img/upscayl/roselend-26.jpg&quot; alt=&quot;before Upscayl&quot; loading=&quot;lazy&quot;&gt;
-&lt;img src=&quot;https://olivier3lanc.me/assets/img/upscayl/roselend-26_upscayl_4x_upscayl-lite-4x.avif&quot; alt=&quot;after Upscayl model: upscayl-lite 4x&quot; loading=&quot;lazy&quot;&gt;
+&lt;img src=&quot;/assets/img/upscayl/roselend-26.jpg&quot; alt=&quot;before Upscayl&quot; loading=&quot;lazy&quot;&gt;
+&lt;img src=&quot;/assets/img/upscayl/roselend-26_upscayl_4x_upscayl-lite-4x.avif&quot; alt=&quot;after Upscayl model: upscayl-lite 4x&quot; loading=&quot;lazy&quot;&gt;
 &lt;/div&gt;
 &lt;figcaption&gt;
 Roselend 3 with upscayl model: upscayl-lite 4x -
-&lt;a href=&quot;https://olivier3lanc.me/assets/img/upscayl/roselend-26.jpg&quot; target=&quot;_blank&quot; title=&quot;Open source file in a new tab&quot;&gt;
+&lt;a href=&quot;/assets/img/upscayl/roselend-26.jpg&quot; target=&quot;_blank&quot; title=&quot;Open source file in a new tab&quot;&gt;
 Original file
 &lt;/a&gt; 
-&lt;a href=&quot;https://olivier3lanc.me/assets/img/upscayl/roselend-26_upscayl_4x_upscayl-lite-4x.avif&quot; class=&quot;btn btn-primary-light&quot; target=&quot;_blank&quot; title=&quot;Open upscaled file in a new tab&quot;&gt;
+&lt;a href=&quot;/assets/img/upscayl/roselend-26_upscayl_4x_upscayl-lite-4x.avif&quot; class=&quot;btn btn-primary-light&quot; target=&quot;_blank&quot; title=&quot;Open upscaled file in a new tab&quot;&gt;
 Upscaled file
 &lt;/a&gt;
 &lt;/figcaption&gt;
@@ -852,15 +884,15 @@ Upscaled file
 &lt;p&gt;&lt;/p&gt;&lt;h2&gt;Roselend 3 with high-fidelity&lt;/h2&gt;
 &lt;figure class=&quot;wide&quot;&gt;
 &lt;div class=&quot;image-compare w-100&quot;&gt;
-&lt;img src=&quot;https://olivier3lanc.me/assets/img/upscayl/roselend-26.jpg&quot; alt=&quot;before Upscayl&quot; loading=&quot;lazy&quot;&gt;
-&lt;img src=&quot;https://olivier3lanc.me/assets/img/upscayl/roselend-26_upscayl_4x_high-fidelity-4x.avif&quot; alt=&quot;after Upscayl model: high-fidelity 4x&quot; loading=&quot;lazy&quot;&gt;
+&lt;img src=&quot;/assets/img/upscayl/roselend-26.jpg&quot; alt=&quot;before Upscayl&quot; loading=&quot;lazy&quot;&gt;
+&lt;img src=&quot;/assets/img/upscayl/roselend-26_upscayl_4x_high-fidelity-4x.avif&quot; alt=&quot;after Upscayl model: high-fidelity 4x&quot; loading=&quot;lazy&quot;&gt;
 &lt;/div&gt;
 &lt;figcaption&gt;
 Roselend 3 with upscayl model: high-fidelity 4x -
-&lt;a href=&quot;https://olivier3lanc.me/assets/img/upscayl/roselend-26.jpg&quot; target=&quot;_blank&quot; title=&quot;Open source file in a new tab&quot;&gt;
+&lt;a href=&quot;/assets/img/upscayl/roselend-26.jpg&quot; target=&quot;_blank&quot; title=&quot;Open source file in a new tab&quot;&gt;
 Original file
 &lt;/a&gt; 
-&lt;a href=&quot;https://olivier3lanc.me/assets/img/upscayl/roselend-26_upscayl_4x_high-fidelity-4x.avif&quot; class=&quot;btn btn-primary-light&quot; target=&quot;_blank&quot; title=&quot;Open upscaled file in a new tab&quot;&gt;
+&lt;a href=&quot;/assets/img/upscayl/roselend-26_upscayl_4x_high-fidelity-4x.avif&quot; class=&quot;btn btn-primary-light&quot; target=&quot;_blank&quot; title=&quot;Open upscaled file in a new tab&quot;&gt;
 Upscaled file
 &lt;/a&gt;
 &lt;/figcaption&gt;
@@ -868,15 +900,15 @@ Upscaled file
 &lt;p&gt;&lt;/p&gt;&lt;h2&gt;Roselend 3 with remacri&lt;/h2&gt;
 &lt;figure class=&quot;wide&quot;&gt;
 &lt;div class=&quot;image-compare w-100&quot;&gt;
-&lt;img src=&quot;https://olivier3lanc.me/assets/img/upscayl/roselend-26.jpg&quot; alt=&quot;before Upscayl&quot; loading=&quot;lazy&quot;&gt;
-&lt;img src=&quot;https://olivier3lanc.me/assets/img/upscayl/roselend-26_upscayl_4x_remacri-4x.avif&quot; alt=&quot;after Upscayl model: remacri 4x&quot; loading=&quot;lazy&quot;&gt;
+&lt;img src=&quot;/assets/img/upscayl/roselend-26.jpg&quot; alt=&quot;before Upscayl&quot; loading=&quot;lazy&quot;&gt;
+&lt;img src=&quot;/assets/img/upscayl/roselend-26_upscayl_4x_remacri-4x.avif&quot; alt=&quot;after Upscayl model: remacri 4x&quot; loading=&quot;lazy&quot;&gt;
 &lt;/div&gt;
 &lt;figcaption&gt;
 Roselend 3 with upscayl model: remacri 4x -
-&lt;a href=&quot;https://olivier3lanc.me/assets/img/upscayl/roselend-26.jpg&quot; target=&quot;_blank&quot; title=&quot;Open source file in a new tab&quot;&gt;
+&lt;a href=&quot;/assets/img/upscayl/roselend-26.jpg&quot; target=&quot;_blank&quot; title=&quot;Open source file in a new tab&quot;&gt;
 Original file
 &lt;/a&gt; 
-&lt;a href=&quot;https://olivier3lanc.me/assets/img/upscayl/roselend-26_upscayl_4x_remacri-4x.avif&quot; class=&quot;btn btn-primary-light&quot; target=&quot;_blank&quot; title=&quot;Open upscaled file in a new tab&quot;&gt;
+&lt;a href=&quot;/assets/img/upscayl/roselend-26_upscayl_4x_remacri-4x.avif&quot; class=&quot;btn btn-primary-light&quot; target=&quot;_blank&quot; title=&quot;Open upscaled file in a new tab&quot;&gt;
 Upscaled file
 &lt;/a&gt;
 &lt;/figcaption&gt;
@@ -884,15 +916,15 @@ Upscaled file
 &lt;p&gt;&lt;/p&gt;&lt;h2&gt;Roselend 3 with ultramix-balanced&lt;/h2&gt;
 &lt;figure class=&quot;wide&quot;&gt;
 &lt;div class=&quot;image-compare w-100&quot;&gt;
-&lt;img src=&quot;https://olivier3lanc.me/assets/img/upscayl/roselend-26.jpg&quot; alt=&quot;before Upscayl&quot; loading=&quot;lazy&quot;&gt;
-&lt;img src=&quot;https://olivier3lanc.me/assets/img/upscayl/roselend-26_upscayl_4x_ultramix-balanced-4x.avif&quot; alt=&quot;after Upscayl model: ultramix-balanced 4x&quot; loading=&quot;lazy&quot;&gt;
+&lt;img src=&quot;/assets/img/upscayl/roselend-26.jpg&quot; alt=&quot;before Upscayl&quot; loading=&quot;lazy&quot;&gt;
+&lt;img src=&quot;/assets/img/upscayl/roselend-26_upscayl_4x_ultramix-balanced-4x.avif&quot; alt=&quot;after Upscayl model: ultramix-balanced 4x&quot; loading=&quot;lazy&quot;&gt;
 &lt;/div&gt;
 &lt;figcaption&gt;
 Roselend 3 with upscayl model: ultramix-balanced 4x -
-&lt;a href=&quot;https://olivier3lanc.me/assets/img/upscayl/roselend-26.jpg&quot; target=&quot;_blank&quot; title=&quot;Open source file in a new tab&quot;&gt;
+&lt;a href=&quot;/assets/img/upscayl/roselend-26.jpg&quot; target=&quot;_blank&quot; title=&quot;Open source file in a new tab&quot;&gt;
 Original file
 &lt;/a&gt; 
-&lt;a href=&quot;https://olivier3lanc.me/assets/img/upscayl/roselend-26_upscayl_4x_ultramix-balanced-4x.avif&quot; class=&quot;btn btn-primary-light&quot; target=&quot;_blank&quot; title=&quot;Open upscaled file in a new tab&quot;&gt;
+&lt;a href=&quot;/assets/img/upscayl/roselend-26_upscayl_4x_ultramix-balanced-4x.avif&quot; class=&quot;btn btn-primary-light&quot; target=&quot;_blank&quot; title=&quot;Open upscaled file in a new tab&quot;&gt;
 Upscaled file
 &lt;/a&gt;
 &lt;/figcaption&gt;
@@ -900,15 +932,15 @@ Upscaled file
 &lt;p&gt;&lt;/p&gt;&lt;h2&gt;Roselend 3 with ultrasharp&lt;/h2&gt;
 &lt;figure class=&quot;wide&quot;&gt;
 &lt;div class=&quot;image-compare w-100&quot;&gt;
-&lt;img src=&quot;https://olivier3lanc.me/assets/img/upscayl/roselend-26.jpg&quot; alt=&quot;before Upscayl&quot; loading=&quot;lazy&quot;&gt;
-&lt;img src=&quot;https://olivier3lanc.me/assets/img/upscayl/roselend-26_upscayl_4x_ultrasharp-4x.avif&quot; alt=&quot;after Upscayl model: ultrasharp 4x&quot; loading=&quot;lazy&quot;&gt;
+&lt;img src=&quot;/assets/img/upscayl/roselend-26.jpg&quot; alt=&quot;before Upscayl&quot; loading=&quot;lazy&quot;&gt;
+&lt;img src=&quot;/assets/img/upscayl/roselend-26_upscayl_4x_ultrasharp-4x.avif&quot; alt=&quot;after Upscayl model: ultrasharp 4x&quot; loading=&quot;lazy&quot;&gt;
 &lt;/div&gt;
 &lt;figcaption&gt;
 Roselend 3 with upscayl model: ultrasharp 4x -
-&lt;a href=&quot;https://olivier3lanc.me/assets/img/upscayl/roselend-26.jpg&quot; target=&quot;_blank&quot; title=&quot;Open source file in a new tab&quot;&gt;
+&lt;a href=&quot;/assets/img/upscayl/roselend-26.jpg&quot; target=&quot;_blank&quot; title=&quot;Open source file in a new tab&quot;&gt;
 Original file
 &lt;/a&gt; 
-&lt;a href=&quot;https://olivier3lanc.me/assets/img/upscayl/roselend-26_upscayl_4x_ultrasharp-4x.avif&quot; class=&quot;btn btn-primary-light&quot; target=&quot;_blank&quot; title=&quot;Open upscaled file in a new tab&quot;&gt;
+&lt;a href=&quot;/assets/img/upscayl/roselend-26_upscayl_4x_ultrasharp-4x.avif&quot; class=&quot;btn btn-primary-light&quot; target=&quot;_blank&quot; title=&quot;Open upscaled file in a new tab&quot;&gt;
 Upscaled file
 &lt;/a&gt;
 &lt;/figcaption&gt;
@@ -916,15 +948,15 @@ Upscaled file
 &lt;p&gt;&lt;/p&gt;&lt;h2&gt;Roselend 3 with digital-art&lt;/h2&gt;
 &lt;figure class=&quot;wide&quot;&gt;
 &lt;div class=&quot;image-compare w-100&quot;&gt;
-&lt;img src=&quot;https://olivier3lanc.me/assets/img/upscayl/roselend-26.jpg&quot; alt=&quot;before Upscayl&quot; loading=&quot;lazy&quot;&gt;
-&lt;img src=&quot;https://olivier3lanc.me/assets/img/upscayl/roselend-26_upscayl_4x_digital-art-4x.avif&quot; alt=&quot;after Upscayl model: digital-art 4x&quot; loading=&quot;lazy&quot;&gt;
+&lt;img src=&quot;/assets/img/upscayl/roselend-26.jpg&quot; alt=&quot;before Upscayl&quot; loading=&quot;lazy&quot;&gt;
+&lt;img src=&quot;/assets/img/upscayl/roselend-26_upscayl_4x_digital-art-4x.avif&quot; alt=&quot;after Upscayl model: digital-art 4x&quot; loading=&quot;lazy&quot;&gt;
 &lt;/div&gt;
 &lt;figcaption&gt;
 Roselend 3 with upscayl model: digital-art 4x -
-&lt;a href=&quot;https://olivier3lanc.me/assets/img/upscayl/roselend-26.jpg&quot; target=&quot;_blank&quot; title=&quot;Open source file in a new tab&quot;&gt;
+&lt;a href=&quot;/assets/img/upscayl/roselend-26.jpg&quot; target=&quot;_blank&quot; title=&quot;Open source file in a new tab&quot;&gt;
 Original file
 &lt;/a&gt; 
-&lt;a href=&quot;https://olivier3lanc.me/assets/img/upscayl/roselend-26_upscayl_4x_digital-art-4x.avif&quot; class=&quot;btn btn-primary-light&quot; target=&quot;_blank&quot; title=&quot;Open upscaled file in a new tab&quot;&gt;
+&lt;a href=&quot;/assets/img/upscayl/roselend-26_upscayl_4x_digital-art-4x.avif&quot; class=&quot;btn btn-primary-light&quot; target=&quot;_blank&quot; title=&quot;Open upscaled file in a new tab&quot;&gt;
 Upscaled file
 &lt;/a&gt;
 &lt;/figcaption&gt;
@@ -932,15 +964,15 @@ Upscaled file
 &lt;p&gt;&lt;/p&gt;&lt;h2&gt;Roselend 3 with LSDIRplusC&lt;/h2&gt;
 &lt;figure class=&quot;wide&quot;&gt;
 &lt;div class=&quot;image-compare w-100&quot;&gt;
-&lt;img src=&quot;https://olivier3lanc.me/assets/img/upscayl/roselend-26.jpg&quot; alt=&quot;before Upscayl&quot; loading=&quot;lazy&quot;&gt;
-&lt;img src=&quot;https://olivier3lanc.me/assets/img/upscayl/roselend-26_upscayl_4x_LSDIRplusC-4x.avif&quot; alt=&quot;after Upscayl model: LSDIRplusC 4x&quot; loading=&quot;lazy&quot;&gt;
+&lt;img src=&quot;/assets/img/upscayl/roselend-26.jpg&quot; alt=&quot;before Upscayl&quot; loading=&quot;lazy&quot;&gt;
+&lt;img src=&quot;/assets/img/upscayl/roselend-26_upscayl_4x_LSDIRplusC-4x.avif&quot; alt=&quot;after Upscayl model: LSDIRplusC 4x&quot; loading=&quot;lazy&quot;&gt;
 &lt;/div&gt;
 &lt;figcaption&gt;
 Roselend 3 with upscayl model: LSDIRplusC 4x -
-&lt;a href=&quot;https://olivier3lanc.me/assets/img/upscayl/roselend-26.jpg&quot; target=&quot;_blank&quot; title=&quot;Open source file in a new tab&quot;&gt;
+&lt;a href=&quot;/assets/img/upscayl/roselend-26.jpg&quot; target=&quot;_blank&quot; title=&quot;Open source file in a new tab&quot;&gt;
 Original file
 &lt;/a&gt; 
-&lt;a href=&quot;https://olivier3lanc.me/assets/img/upscayl/roselend-26_upscayl_4x_LSDIRplusC-4x.avif&quot; class=&quot;btn btn-primary-light&quot; target=&quot;_blank&quot; title=&quot;Open upscaled file in a new tab&quot;&gt;
+&lt;a href=&quot;/assets/img/upscayl/roselend-26_upscayl_4x_LSDIRplusC-4x.avif&quot; class=&quot;btn btn-primary-light&quot; target=&quot;_blank&quot; title=&quot;Open upscaled file in a new tab&quot;&gt;
 Upscaled file
 &lt;/a&gt;
 &lt;/figcaption&gt;
@@ -948,15 +980,15 @@ Upscaled file
 &lt;p&gt;&lt;/p&gt;&lt;h2&gt;Roselend 3 with NMKD-Superscale-SP_178000_G&lt;/h2&gt;
 &lt;figure class=&quot;wide&quot;&gt;
 &lt;div class=&quot;image-compare w-100&quot;&gt;
-&lt;img src=&quot;https://olivier3lanc.me/assets/img/upscayl/roselend-26.jpg&quot; alt=&quot;before Upscayl&quot; loading=&quot;lazy&quot;&gt;
-&lt;img src=&quot;https://olivier3lanc.me/assets/img/upscayl/roselend-26_upscayl_4x_NMKD-Superscale-SP_178000_G-4x.avif&quot; alt=&quot;after Upscayl model: NMKD-Superscale-SP_178000_G 4x&quot; loading=&quot;lazy&quot;&gt;
+&lt;img src=&quot;/assets/img/upscayl/roselend-26.jpg&quot; alt=&quot;before Upscayl&quot; loading=&quot;lazy&quot;&gt;
+&lt;img src=&quot;/assets/img/upscayl/roselend-26_upscayl_4x_NMKD-Superscale-SP_178000_G-4x.avif&quot; alt=&quot;after Upscayl model: NMKD-Superscale-SP_178000_G 4x&quot; loading=&quot;lazy&quot;&gt;
 &lt;/div&gt;
 &lt;figcaption&gt;
 Roselend 3 with upscayl model: NMKD-Superscale-SP_178000_G 4x -
-&lt;a href=&quot;https://olivier3lanc.me/assets/img/upscayl/roselend-26.jpg&quot; target=&quot;_blank&quot; title=&quot;Open source file in a new tab&quot;&gt;
+&lt;a href=&quot;/assets/img/upscayl/roselend-26.jpg&quot; target=&quot;_blank&quot; title=&quot;Open source file in a new tab&quot;&gt;
 Original file
 &lt;/a&gt; 
-&lt;a href=&quot;https://olivier3lanc.me/assets/img/upscayl/roselend-26_upscayl_4x_NMKD-Superscale-SP_178000_G-4x.avif&quot; class=&quot;btn btn-primary-light&quot; target=&quot;_blank&quot; title=&quot;Open upscaled file in a new tab&quot;&gt;
+&lt;a href=&quot;/assets/img/upscayl/roselend-26_upscayl_4x_NMKD-Superscale-SP_178000_G-4x.avif&quot; class=&quot;btn btn-primary-light&quot; target=&quot;_blank&quot; title=&quot;Open upscaled file in a new tab&quot;&gt;
 Upscaled file
 &lt;/a&gt;
 &lt;/figcaption&gt;
@@ -964,15 +996,15 @@ Upscaled file
 &lt;p&gt;&lt;/p&gt;&lt;h2&gt;Roselend 4 with upscayl-standard&lt;/h2&gt;
 &lt;figure class=&quot;wide&quot;&gt;
 &lt;div class=&quot;image-compare w-100&quot;&gt;
-&lt;img src=&quot;https://olivier3lanc.me/assets/img/upscayl/roselend-36.jpg&quot; alt=&quot;before Upscayl&quot; loading=&quot;lazy&quot;&gt;
-&lt;img src=&quot;https://olivier3lanc.me/assets/img/upscayl/roselend-36_upscayl_4x_upscayl-standard-4x.avif&quot; alt=&quot;after Upscayl model: upscayl-standard 4x&quot; loading=&quot;lazy&quot;&gt;
+&lt;img src=&quot;/assets/img/upscayl/roselend-36.jpg&quot; alt=&quot;before Upscayl&quot; loading=&quot;lazy&quot;&gt;
+&lt;img src=&quot;/assets/img/upscayl/roselend-36_upscayl_4x_upscayl-standard-4x.avif&quot; alt=&quot;after Upscayl model: upscayl-standard 4x&quot; loading=&quot;lazy&quot;&gt;
 &lt;/div&gt;
 &lt;figcaption&gt;
 Roselend 4 with upscayl model: upscayl-standard 4x -
-&lt;a href=&quot;https://olivier3lanc.me/assets/img/upscayl/roselend-36.jpg&quot; target=&quot;_blank&quot; title=&quot;Open source file in a new tab&quot;&gt;
+&lt;a href=&quot;/assets/img/upscayl/roselend-36.jpg&quot; target=&quot;_blank&quot; title=&quot;Open source file in a new tab&quot;&gt;
 Original file
 &lt;/a&gt; 
-&lt;a href=&quot;https://olivier3lanc.me/assets/img/upscayl/roselend-36_upscayl_4x_upscayl-standard-4x.avif&quot; class=&quot;btn btn-primary-light&quot; target=&quot;_blank&quot; title=&quot;Open upscaled file in a new tab&quot;&gt;
+&lt;a href=&quot;/assets/img/upscayl/roselend-36_upscayl_4x_upscayl-standard-4x.avif&quot; class=&quot;btn btn-primary-light&quot; target=&quot;_blank&quot; title=&quot;Open upscaled file in a new tab&quot;&gt;
 Upscaled file
 &lt;/a&gt;
 &lt;/figcaption&gt;
@@ -980,15 +1012,15 @@ Upscaled file
 &lt;p&gt;&lt;/p&gt;&lt;h2&gt;Roselend 4 with upscayl-lite&lt;/h2&gt;
 &lt;figure class=&quot;wide&quot;&gt;
 &lt;div class=&quot;image-compare w-100&quot;&gt;
-&lt;img src=&quot;https://olivier3lanc.me/assets/img/upscayl/roselend-36.jpg&quot; alt=&quot;before Upscayl&quot; loading=&quot;lazy&quot;&gt;
-&lt;img src=&quot;https://olivier3lanc.me/assets/img/upscayl/roselend-36_upscayl_4x_upscayl-lite-4x.avif&quot; alt=&quot;after Upscayl model: upscayl-lite 4x&quot; loading=&quot;lazy&quot;&gt;
+&lt;img src=&quot;/assets/img/upscayl/roselend-36.jpg&quot; alt=&quot;before Upscayl&quot; loading=&quot;lazy&quot;&gt;
+&lt;img src=&quot;/assets/img/upscayl/roselend-36_upscayl_4x_upscayl-lite-4x.avif&quot; alt=&quot;after Upscayl model: upscayl-lite 4x&quot; loading=&quot;lazy&quot;&gt;
 &lt;/div&gt;
 &lt;figcaption&gt;
 Roselend 4 with upscayl model: upscayl-lite 4x -
-&lt;a href=&quot;https://olivier3lanc.me/assets/img/upscayl/roselend-36.jpg&quot; target=&quot;_blank&quot; title=&quot;Open source file in a new tab&quot;&gt;
+&lt;a href=&quot;/assets/img/upscayl/roselend-36.jpg&quot; target=&quot;_blank&quot; title=&quot;Open source file in a new tab&quot;&gt;
 Original file
 &lt;/a&gt; 
-&lt;a href=&quot;https://olivier3lanc.me/assets/img/upscayl/roselend-36_upscayl_4x_upscayl-lite-4x.avif&quot; class=&quot;btn btn-primary-light&quot; target=&quot;_blank&quot; title=&quot;Open upscaled file in a new tab&quot;&gt;
+&lt;a href=&quot;/assets/img/upscayl/roselend-36_upscayl_4x_upscayl-lite-4x.avif&quot; class=&quot;btn btn-primary-light&quot; target=&quot;_blank&quot; title=&quot;Open upscaled file in a new tab&quot;&gt;
 Upscaled file
 &lt;/a&gt;
 &lt;/figcaption&gt;
@@ -996,15 +1028,15 @@ Upscaled file
 &lt;p&gt;&lt;/p&gt;&lt;h2&gt;Roselend 4 with high-fidelity&lt;/h2&gt;
 &lt;figure class=&quot;wide&quot;&gt;
 &lt;div class=&quot;image-compare w-100&quot;&gt;
-&lt;img src=&quot;https://olivier3lanc.me/assets/img/upscayl/roselend-36.jpg&quot; alt=&quot;before Upscayl&quot; loading=&quot;lazy&quot;&gt;
-&lt;img src=&quot;https://olivier3lanc.me/assets/img/upscayl/roselend-36_upscayl_4x_high-fidelity-4x.avif&quot; alt=&quot;after Upscayl model: high-fidelity 4x&quot; loading=&quot;lazy&quot;&gt;
+&lt;img src=&quot;/assets/img/upscayl/roselend-36.jpg&quot; alt=&quot;before Upscayl&quot; loading=&quot;lazy&quot;&gt;
+&lt;img src=&quot;/assets/img/upscayl/roselend-36_upscayl_4x_high-fidelity-4x.avif&quot; alt=&quot;after Upscayl model: high-fidelity 4x&quot; loading=&quot;lazy&quot;&gt;
 &lt;/div&gt;
 &lt;figcaption&gt;
 Roselend 4 with upscayl model: high-fidelity 4x -
-&lt;a href=&quot;https://olivier3lanc.me/assets/img/upscayl/roselend-36.jpg&quot; target=&quot;_blank&quot; title=&quot;Open source file in a new tab&quot;&gt;
+&lt;a href=&quot;/assets/img/upscayl/roselend-36.jpg&quot; target=&quot;_blank&quot; title=&quot;Open source file in a new tab&quot;&gt;
 Original file
 &lt;/a&gt; 
-&lt;a href=&quot;https://olivier3lanc.me/assets/img/upscayl/roselend-36_upscayl_4x_high-fidelity-4x.avif&quot; class=&quot;btn btn-primary-light&quot; target=&quot;_blank&quot; title=&quot;Open upscaled file in a new tab&quot;&gt;
+&lt;a href=&quot;/assets/img/upscayl/roselend-36_upscayl_4x_high-fidelity-4x.avif&quot; class=&quot;btn btn-primary-light&quot; target=&quot;_blank&quot; title=&quot;Open upscaled file in a new tab&quot;&gt;
 Upscaled file
 &lt;/a&gt;
 &lt;/figcaption&gt;
@@ -1012,15 +1044,15 @@ Upscaled file
 &lt;p&gt;&lt;/p&gt;&lt;h2&gt;Roselend 4 with remacri&lt;/h2&gt;
 &lt;figure class=&quot;wide&quot;&gt;
 &lt;div class=&quot;image-compare w-100&quot;&gt;
-&lt;img src=&quot;https://olivier3lanc.me/assets/img/upscayl/roselend-36.jpg&quot; alt=&quot;before Upscayl&quot; loading=&quot;lazy&quot;&gt;
-&lt;img src=&quot;https://olivier3lanc.me/assets/img/upscayl/roselend-36_upscayl_4x_remacri-4x.avif&quot; alt=&quot;after Upscayl model: remacri 4x&quot; loading=&quot;lazy&quot;&gt;
+&lt;img src=&quot;/assets/img/upscayl/roselend-36.jpg&quot; alt=&quot;before Upscayl&quot; loading=&quot;lazy&quot;&gt;
+&lt;img src=&quot;/assets/img/upscayl/roselend-36_upscayl_4x_remacri-4x.avif&quot; alt=&quot;after Upscayl model: remacri 4x&quot; loading=&quot;lazy&quot;&gt;
 &lt;/div&gt;
 &lt;figcaption&gt;
 Roselend 4 with upscayl model: remacri 4x -
-&lt;a href=&quot;https://olivier3lanc.me/assets/img/upscayl/roselend-36.jpg&quot; target=&quot;_blank&quot; title=&quot;Open source file in a new tab&quot;&gt;
+&lt;a href=&quot;/assets/img/upscayl/roselend-36.jpg&quot; target=&quot;_blank&quot; title=&quot;Open source file in a new tab&quot;&gt;
 Original file
 &lt;/a&gt; 
-&lt;a href=&quot;https://olivier3lanc.me/assets/img/upscayl/roselend-36_upscayl_4x_remacri-4x.avif&quot; class=&quot;btn btn-primary-light&quot; target=&quot;_blank&quot; title=&quot;Open upscaled file in a new tab&quot;&gt;
+&lt;a href=&quot;/assets/img/upscayl/roselend-36_upscayl_4x_remacri-4x.avif&quot; class=&quot;btn btn-primary-light&quot; target=&quot;_blank&quot; title=&quot;Open upscaled file in a new tab&quot;&gt;
 Upscaled file
 &lt;/a&gt;
 &lt;/figcaption&gt;
@@ -1028,15 +1060,15 @@ Upscaled file
 &lt;p&gt;&lt;/p&gt;&lt;h2&gt;Roselend 4 with ultramix-balanced&lt;/h2&gt;
 &lt;figure class=&quot;wide&quot;&gt;
 &lt;div class=&quot;image-compare w-100&quot;&gt;
-&lt;img src=&quot;https://olivier3lanc.me/assets/img/upscayl/roselend-36.jpg&quot; alt=&quot;before Upscayl&quot; loading=&quot;lazy&quot;&gt;
-&lt;img src=&quot;https://olivier3lanc.me/assets/img/upscayl/roselend-36_upscayl_4x_ultramix-balanced-4x.avif&quot; alt=&quot;after Upscayl model: ultramix-balanced 4x&quot; loading=&quot;lazy&quot;&gt;
+&lt;img src=&quot;/assets/img/upscayl/roselend-36.jpg&quot; alt=&quot;before Upscayl&quot; loading=&quot;lazy&quot;&gt;
+&lt;img src=&quot;/assets/img/upscayl/roselend-36_upscayl_4x_ultramix-balanced-4x.avif&quot; alt=&quot;after Upscayl model: ultramix-balanced 4x&quot; loading=&quot;lazy&quot;&gt;
 &lt;/div&gt;
 &lt;figcaption&gt;
 Roselend 4 with upscayl model: ultramix-balanced 4x -
-&lt;a href=&quot;https://olivier3lanc.me/assets/img/upscayl/roselend-36.jpg&quot; target=&quot;_blank&quot; title=&quot;Open source file in a new tab&quot;&gt;
+&lt;a href=&quot;/assets/img/upscayl/roselend-36.jpg&quot; target=&quot;_blank&quot; title=&quot;Open source file in a new tab&quot;&gt;
 Original file
 &lt;/a&gt; 
-&lt;a href=&quot;https://olivier3lanc.me/assets/img/upscayl/roselend-36_upscayl_4x_ultramix-balanced-4x.avif&quot; class=&quot;btn btn-primary-light&quot; target=&quot;_blank&quot; title=&quot;Open upscaled file in a new tab&quot;&gt;
+&lt;a href=&quot;/assets/img/upscayl/roselend-36_upscayl_4x_ultramix-balanced-4x.avif&quot; class=&quot;btn btn-primary-light&quot; target=&quot;_blank&quot; title=&quot;Open upscaled file in a new tab&quot;&gt;
 Upscaled file
 &lt;/a&gt;
 &lt;/figcaption&gt;
@@ -1044,15 +1076,15 @@ Upscaled file
 &lt;p&gt;&lt;/p&gt;&lt;h2&gt;Roselend 4 with ultrasharp&lt;/h2&gt;
 &lt;figure class=&quot;wide&quot;&gt;
 &lt;div class=&quot;image-compare w-100&quot;&gt;
-&lt;img src=&quot;https://olivier3lanc.me/assets/img/upscayl/roselend-36.jpg&quot; alt=&quot;before Upscayl&quot; loading=&quot;lazy&quot;&gt;
-&lt;img src=&quot;https://olivier3lanc.me/assets/img/upscayl/roselend-36_upscayl_4x_ultrasharp-4x.avif&quot; alt=&quot;after Upscayl model: ultrasharp 4x&quot; loading=&quot;lazy&quot;&gt;
+&lt;img src=&quot;/assets/img/upscayl/roselend-36.jpg&quot; alt=&quot;before Upscayl&quot; loading=&quot;lazy&quot;&gt;
+&lt;img src=&quot;/assets/img/upscayl/roselend-36_upscayl_4x_ultrasharp-4x.avif&quot; alt=&quot;after Upscayl model: ultrasharp 4x&quot; loading=&quot;lazy&quot;&gt;
 &lt;/div&gt;
 &lt;figcaption&gt;
 Roselend 4 with upscayl model: ultrasharp 4x -
-&lt;a href=&quot;https://olivier3lanc.me/assets/img/upscayl/roselend-36.jpg&quot; target=&quot;_blank&quot; title=&quot;Open source file in a new tab&quot;&gt;
+&lt;a href=&quot;/assets/img/upscayl/roselend-36.jpg&quot; target=&quot;_blank&quot; title=&quot;Open source file in a new tab&quot;&gt;
 Original file
 &lt;/a&gt; 
-&lt;a href=&quot;https://olivier3lanc.me/assets/img/upscayl/roselend-36_upscayl_4x_ultrasharp-4x.avif&quot; class=&quot;btn btn-primary-light&quot; target=&quot;_blank&quot; title=&quot;Open upscaled file in a new tab&quot;&gt;
+&lt;a href=&quot;/assets/img/upscayl/roselend-36_upscayl_4x_ultrasharp-4x.avif&quot; class=&quot;btn btn-primary-light&quot; target=&quot;_blank&quot; title=&quot;Open upscaled file in a new tab&quot;&gt;
 Upscaled file
 &lt;/a&gt;
 &lt;/figcaption&gt;
@@ -1060,15 +1092,15 @@ Upscaled file
 &lt;p&gt;&lt;/p&gt;&lt;h2&gt;Roselend 4 with digital-art&lt;/h2&gt;
 &lt;figure class=&quot;wide&quot;&gt;
 &lt;div class=&quot;image-compare w-100&quot;&gt;
-&lt;img src=&quot;https://olivier3lanc.me/assets/img/upscayl/roselend-36.jpg&quot; alt=&quot;before Upscayl&quot; loading=&quot;lazy&quot;&gt;
-&lt;img src=&quot;https://olivier3lanc.me/assets/img/upscayl/roselend-36_upscayl_4x_digital-art-4x.avif&quot; alt=&quot;after Upscayl model: digital-art 4x&quot; loading=&quot;lazy&quot;&gt;
+&lt;img src=&quot;/assets/img/upscayl/roselend-36.jpg&quot; alt=&quot;before Upscayl&quot; loading=&quot;lazy&quot;&gt;
+&lt;img src=&quot;/assets/img/upscayl/roselend-36_upscayl_4x_digital-art-4x.avif&quot; alt=&quot;after Upscayl model: digital-art 4x&quot; loading=&quot;lazy&quot;&gt;
 &lt;/div&gt;
 &lt;figcaption&gt;
 Roselend 4 with upscayl model: digital-art 4x -
-&lt;a href=&quot;https://olivier3lanc.me/assets/img/upscayl/roselend-36.jpg&quot; target=&quot;_blank&quot; title=&quot;Open source file in a new tab&quot;&gt;
+&lt;a href=&quot;/assets/img/upscayl/roselend-36.jpg&quot; target=&quot;_blank&quot; title=&quot;Open source file in a new tab&quot;&gt;
 Original file
 &lt;/a&gt; 
-&lt;a href=&quot;https://olivier3lanc.me/assets/img/upscayl/roselend-36_upscayl_4x_digital-art-4x.avif&quot; class=&quot;btn btn-primary-light&quot; target=&quot;_blank&quot; title=&quot;Open upscaled file in a new tab&quot;&gt;
+&lt;a href=&quot;/assets/img/upscayl/roselend-36_upscayl_4x_digital-art-4x.avif&quot; class=&quot;btn btn-primary-light&quot; target=&quot;_blank&quot; title=&quot;Open upscaled file in a new tab&quot;&gt;
 Upscaled file
 &lt;/a&gt;
 &lt;/figcaption&gt;
@@ -1076,15 +1108,15 @@ Upscaled file
 &lt;p&gt;&lt;/p&gt;&lt;h2&gt;Roselend 4 with LSDIRplusC&lt;/h2&gt;
 &lt;figure class=&quot;wide&quot;&gt;
 &lt;div class=&quot;image-compare w-100&quot;&gt;
-&lt;img src=&quot;https://olivier3lanc.me/assets/img/upscayl/roselend-36.jpg&quot; alt=&quot;before Upscayl&quot; loading=&quot;lazy&quot;&gt;
-&lt;img src=&quot;https://olivier3lanc.me/assets/img/upscayl/roselend-36_upscayl_4x_LSDIRplusC-4x.avif&quot; alt=&quot;after Upscayl model: LSDIRplusC 4x&quot; loading=&quot;lazy&quot;&gt;
+&lt;img src=&quot;/assets/img/upscayl/roselend-36.jpg&quot; alt=&quot;before Upscayl&quot; loading=&quot;lazy&quot;&gt;
+&lt;img src=&quot;/assets/img/upscayl/roselend-36_upscayl_4x_LSDIRplusC-4x.avif&quot; alt=&quot;after Upscayl model: LSDIRplusC 4x&quot; loading=&quot;lazy&quot;&gt;
 &lt;/div&gt;
 &lt;figcaption&gt;
 Roselend 4 with upscayl model: LSDIRplusC 4x -
-&lt;a href=&quot;https://olivier3lanc.me/assets/img/upscayl/roselend-36.jpg&quot; target=&quot;_blank&quot; title=&quot;Open source file in a new tab&quot;&gt;
+&lt;a href=&quot;/assets/img/upscayl/roselend-36.jpg&quot; target=&quot;_blank&quot; title=&quot;Open source file in a new tab&quot;&gt;
 Original file
 &lt;/a&gt; 
-&lt;a href=&quot;https://olivier3lanc.me/assets/img/upscayl/roselend-36_upscayl_4x_LSDIRplusC-4x.avif&quot; class=&quot;btn btn-primary-light&quot; target=&quot;_blank&quot; title=&quot;Open upscaled file in a new tab&quot;&gt;
+&lt;a href=&quot;/assets/img/upscayl/roselend-36_upscayl_4x_LSDIRplusC-4x.avif&quot; class=&quot;btn btn-primary-light&quot; target=&quot;_blank&quot; title=&quot;Open upscaled file in a new tab&quot;&gt;
 Upscaled file
 &lt;/a&gt;
 &lt;/figcaption&gt;
@@ -1092,29 +1124,29 @@ Upscaled file
 &lt;p&gt;&lt;/p&gt;&lt;h2&gt;Roselend 4 with NMKD-Superscale-SP_178000_G&lt;/h2&gt;
 &lt;figure class=&quot;wide&quot;&gt;
 &lt;div class=&quot;image-compare w-100&quot;&gt;
-&lt;img src=&quot;https://olivier3lanc.me/assets/img/upscayl/roselend-36.jpg&quot; alt=&quot;before Upscayl&quot; loading=&quot;lazy&quot;&gt;
-&lt;img src=&quot;https://olivier3lanc.me/assets/img/upscayl/roselend-36_upscayl_4x_NMKD-Superscale-SP_178000_G-4x.avif&quot; alt=&quot;after Upscayl model: NMKD-Superscale-SP_178000_G 4x&quot; loading=&quot;lazy&quot;&gt;
+&lt;img src=&quot;/assets/img/upscayl/roselend-36.jpg&quot; alt=&quot;before Upscayl&quot; loading=&quot;lazy&quot;&gt;
+&lt;img src=&quot;/assets/img/upscayl/roselend-36_upscayl_4x_NMKD-Superscale-SP_178000_G-4x.avif&quot; alt=&quot;after Upscayl model: NMKD-Superscale-SP_178000_G 4x&quot; loading=&quot;lazy&quot;&gt;
 &lt;/div&gt;
 &lt;figcaption&gt;
 Roselend 4 with upscayl model: NMKD-Superscale-SP_178000_G 4x -
-&lt;a href=&quot;https://olivier3lanc.me/assets/img/upscayl/roselend-36.jpg&quot; target=&quot;_blank&quot; title=&quot;Open source file in a new tab&quot;&gt;
+&lt;a href=&quot;/assets/img/upscayl/roselend-36.jpg&quot; target=&quot;_blank&quot; title=&quot;Open source file in a new tab&quot;&gt;
 Original file
 &lt;/a&gt; 
-&lt;a href=&quot;https://olivier3lanc.me/assets/img/upscayl/roselend-36_upscayl_4x_NMKD-Superscale-SP_178000_G-4x.avif&quot; class=&quot;btn btn-primary-light&quot; target=&quot;_blank&quot; title=&quot;Open upscaled file in a new tab&quot;&gt;
+&lt;a href=&quot;/assets/img/upscayl/roselend-36_upscayl_4x_NMKD-Superscale-SP_178000_G-4x.avif&quot; class=&quot;btn btn-primary-light&quot; target=&quot;_blank&quot; title=&quot;Open upscaled file in a new tab&quot;&gt;
 Upscaled file
 &lt;/a&gt;
 &lt;/figcaption&gt;
 &lt;/figure&gt;&lt;p&gt;&lt;/p&gt;
-&lt;script src=&quot;https://olivier3lanc.me/assets/js/image-compare.js&quot;&gt;&lt;/script&gt;
+&lt;script src=&quot;/assets/js/image-compare.js&quot;&gt;&lt;/script&gt;
 &lt;h2&gt;Wrapping up&lt;/h2&gt;
 &lt;p&gt;Even for a single category of picture, there is no single &amp;quot;best&amp;quot; model. For each image, the model giving the best results depends on what you expect and what the model is made for.&lt;/p&gt;
 </content>
         </entry>
-        <entry>
+        <entry xml:lang="en">
             <title>Frontend Links August 2025</title>
-            <link href="https://olivier3lanc.me/blog/new-frontend-links-august-2025/" />
+            <link href="//blog/new-frontend-links-august-2025/" />
             <updated>2025-08-21T00:00:00Z</updated>
-            <id>https://olivier3lanc.me/blog/new-frontend-links-august-2025/</id>
+            <id>//blog/new-frontend-links-august-2025/</id>
             <author>
                 <name>Olivier 3lanc</name>
             </author>
@@ -1145,11 +1177,11 @@ Upscaled file
 &lt;/ul&gt;
 </content>
         </entry>
-        <entry>
+        <entry xml:lang="en">
             <title>Frontend Links July 2025</title>
-            <link href="https://olivier3lanc.me/blog/new-frontend-links-july-2025/" />
+            <link href="//blog/new-frontend-links-july-2025/" />
             <updated>2025-07-24T00:00:00Z</updated>
-            <id>https://olivier3lanc.me/blog/new-frontend-links-july-2025/</id>
+            <id>//blog/new-frontend-links-july-2025/</id>
             <author>
                 <name>Olivier 3lanc</name>
             </author>

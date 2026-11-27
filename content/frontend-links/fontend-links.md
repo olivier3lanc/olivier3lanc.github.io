@@ -7,7 +7,7 @@ permalink: frontend-links/index.html
 eleventyNavigation:
     key: Frontend links
     order: 90
-date: 2026-10-27
+date: 2026-11-26
 tags:
     - frontend-links
 ogImageUrl: "https://og-image.vercel.app/**Frontend%20Links**.png?theme=dark&md=1&fontFamily=source-sans-pro&fontSize=140px"
@@ -23,6 +23,11 @@ ogImageUrl: "https://og-image.vercel.app/**Frontend%20Links**.png?theme=dark&md=
 * [Bitwarden](https://bitwarden.com/) Bitwarden is the most trusted password manager for passwords and passkeys at home or at work, on any browser or device. Start with a free trial.
 * [Proton Pass](https://proton.me/fr/pass) Stockez, partagez et synchronisez des mots de passe, des clés d\'accès, des alias d\'adresse e-mail et plus encore, sur n\'importe quel appareil, avec notre gestionnaire de mots de passe open source gratuit. Pas d\'essai, juste gratuit pour toujours.
 * [LocalSend](https://github.com/localsend/localsend) An open-source cross-platform alternative to AirDrop
+
+## 3D
+
+* [pixemboss](https://pixemboss.com/) Free in-browser pixel and voxel editor: draw pixel shapes with depth or sculpt voxels, and export clean low-poly 3D models - GLB, FBX, OBJ, VOX, sprite sheets and more.
+* [GOXEL](https://goxel.xyz/) Open Source Voxel Editor for Windows, Mac, Linux, iOS, and Android.
 
 ## Accessibility
 
@@ -742,6 +747,7 @@ ogImageUrl: "https://og-image.vercel.app/**Frontend%20Links**.png?theme=dark&md=
 
 ## Metadata
 
+* [HTML Meta Tags &amp; SEO Guide](https://stephcraft.net/docs/meta) A comprehensive guide to configuring meta tags, Open Graph protocols, and Twitter cards for modern web applications and developer documentation.
 * [Free OG Image Generator](https://myogimage.com/) Create beautiful OG Images, Twitter/X Header Images, Blog Featured Images & more for free.
 * [OpenGraph](https://www.opengraph.xyz/) Preview Social Media Share and Generate Metatags. OpenGraph is the easiest way to preview and generate open graph meta tags for any website.
 * [Open Graph Image generator](https://www.jitbit.com/imgen/) Generate social images via http-GET API

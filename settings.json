@@ -33,6 +33,5 @@
     "ogImageUrl": "https://olivier3lanc.me/assets/ogimage-olivier-3lanc.png",
     "htmlBasePathPrefix": "",
     "imgBgColorLightMode": "black",
-    "imgBgColorDarkMode": "black",
-    "productionUrl": "https://olivier3lanc.me"
+    "imgBgColorDarkMode": "black"
 }

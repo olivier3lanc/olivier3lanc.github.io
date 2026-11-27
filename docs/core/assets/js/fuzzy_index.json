@@ -15,16 +15,6 @@
             "description": "Création personnelles HTML, CSS et JavaScript "
         },
         {
-            "url": "/blog/",
-            "title": "./core/libdoc_blog.liquid",
-            "description": " "
-        },
-        {
-            "url": "/tags/",
-            "title": "./core/libdoc_tags.liquid",
-            "description": " "
-        },
-        {
             "url": "/blog/new-frontend-links-august-2025/",
             "title": "Frontend Links August 2025",
             "description": "Newly added links post frontend-links"
@@ -127,6 +117,21 @@
         {
             "url": "/blog/2026-10-new-frontend-links-october-2026/",
             "title": "Frontend Links October 2026",
+            "description": "Newly added links post frontend-links"
+        },
+        {
+            "url": "/blog/",
+            "title": "./core/libdoc_blog.liquid",
+            "description": " "
+        },
+        {
+            "url": "/tags/",
+            "title": "./core/libdoc_tags.liquid",
+            "description": " "
+        },
+        {
+            "url": "/blog/2026-11-new-frontend-links-november-2027/",
+            "title": "Frontend Links November 2026",
             "description": "Newly added links post frontend-links"
         },
         {

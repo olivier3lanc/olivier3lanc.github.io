@@ -1,6 +1,6 @@
 {
   "name": "eleventy-libdoc",
-  "version": "0.14.8",
+  "version": "0.15.0",
   "description": "An Eleventy starter project to craft slick and responsive documentation",
   "main": "index.js",
   "scripts": {
@@ -15,10 +15,9 @@
     "@11ty/eleventy-img": "^7.0.0",
     "@11ty/eleventy-navigation": "^0.3.5",
     "@11ty/eleventy-plugin-rss": "^2.0.4",
-    "sharp": "^0.35.4"
+    "sharp": "^0.35.3"
   },
   "allowScripts": {
-    "fsevents@2.3.3": true,
-    "sharp@0.33.5": true
+    "fsevents@2.3.3": true
   }
 }
