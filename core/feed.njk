@@ -2,13 +2,7 @@
 permalink: feed.xml
 eleventyExcludeFromCollections: true
 ---
-{%- set rootURL -%}
-    {%- if libdocUtils.isProd() -%}
-        {%- if libdocConfig.productionUrl != '/' %}{{ libdocConfig.productionUrl }}{% endif -%}
-    {%- else -%}
-        {%- if libdocConfig.developmentUrl != '/' %}{{ libdocConfig.developmentUrl }}{% endif -%}
-    {%- endif -%}
-{%- endset -%}
+{%- set rootURL -%}{{ libdocConfig.productionUrl }}{%- endset -%}
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="{{ libdocConfig.lang }}">
     <title>{{ libdocConfig.siteTitle }}</title>
