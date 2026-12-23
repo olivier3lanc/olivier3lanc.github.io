@@ -4,16 +4,62 @@
     <subtitle>Développeur front-end hybride UI et UX</subtitle>
     <link href="feed.xml" rel="self" />
     <link href="https://olivier3lanc.me/feed.xml" />
-    <updated>2026-11-26T00:00:00Z</updated>
+    <updated>2026-12-23T00:00:00Z</updated>
     <id>https://olivier3lanc.me/feed.xml</id>
     <author>
         <name>Olivier 3lanc</name>
     </author>
         <entry xml:lang="en">
+            <title>Frontend Links December 2026</title>
+            <link href="https://olivier3lanc.me/blog/2026-12-new-frontend-links-december-2026/" />
+            <updated>2026-12-23T00:00:00Z</updated>
+            <id>https://olivier3lanc.me/blog/2026-12-new-frontend-links-december-2026/</id>
+            <author>
+                <name>Olivier 3lanc</name>
+            </author>
+            <content type="html">
+                
+                    &lt;img src=&quot;https://og-image.vercel.app/**Frontend%20Links%20**December%202026.png?theme=dark&amp;md=1&amp;fontFamily=source-sans-pro&amp;fontSize=100px&quot; alt=&quot;Frontend Links December 2026&quot;&gt;
+                &lt;h2&gt;Tools&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://crisp.photos/&quot;&gt;crisp.photos&lt;/a&gt; Free image upscaler &amp;amp; photo enhancer: Increase resolution 4× (eg. 512px → 2048px)
+Private · runs in your browser·No signup · no uploads·WebGPU accelerated&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://wipe.photos/&quot;&gt;wipe.photos&lt;/a&gt; Paint over objects, people, text, or logos. The AI fills in the background. Free, no watermark, and your photo stays on your device.·WebGPU accelerated&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/satisium/ease&quot;&gt;Ease | Satisium&lt;/a&gt; Design motion that feels real. The ultimate easing visualization and generation tool for modern frontend development.&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://shaper.ui8.dev/&quot;&gt;Shaper&lt;/a&gt; Quick rounded shape SVG creator&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Apps&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://metrolist.cc/&quot;&gt;Metrolist · Music without the noise&lt;/a&gt; A free, open-source YouTube Music player for Android, iOS, Windows, macOS, and Linux. No ads, background play, synced lyrics, offline downloads, and casting.&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/KnifeLemon/Filee&quot;&gt;Filee&lt;/a&gt; Free, open-source file converter. Convert 300+ formats offline by drag &amp;amp; drop — images, PDF, Word, Excel, PowerPoint, HWP/HWPX, video, audio, e-books and archives. No upload, no Office needed.&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://geolibre.app/&quot;&gt;GeoLibre&lt;/a&gt; A lightweight, cloud-native GIS platform for visualizing, exploring, and analyzing geospatial data across desktop and web environments, with a responsive layout for mobile screens.&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://puter.com/&quot;&gt;Puter&lt;/a&gt; One subscription. Unlimited apps. Everything you need to work, create, and play.&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/juansebsol/re-pixel&quot;&gt;RePixel&lt;/a&gt; RePixel is an open-source desktop application for AI image upscaling, enhancement and restoration, written in Rust.&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://formai.tools/&quot;&gt;FormAI&lt;/a&gt; Freedom to create, rent free / Free &amp;amp; open source FormAI: Form Alternative Interfaces Open-source alternatives to Adobe as well as other subscription based creative &amp;amp; developer platforms. Form your creative vision using one of our Alternative Interface platforms.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;JavaScript&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://img-auto-parallax.vercel.app/&quot;&gt;img-auto-parallax&lt;/a&gt; An &amp;lt;img&amp;gt; drop-in WebComponent that brings any photo to life with depth and parallax effects, right on the device.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Learning&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://aresluna.org/ui-style-guides/&quot;&gt;UI style guides&lt;/a&gt; A library of every single UI style guide and guideline document&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Collections&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://tympanus.net/codrops/discover/&quot;&gt;Discover&lt;/a&gt; Tools, products and resources for the creative web&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Fun&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://penna.luruke.com/&quot;&gt;Penna&lt;/a&gt; Ciao, generative handwriting text and WebGL.&lt;/li&gt;
+&lt;/ul&gt;
+</content>
+        </entry>
+        <entry xml:lang="en">
             <title>Frontend Links November 2026</title>
-            <link href="https://olivier3lanc.me/blog/2026-11-new-frontend-links-november-2027/" />
+            <link href="https://olivier3lanc.me/blog/2026-11-new-frontend-links-november-2026/" />
             <updated>2026-11-26T00:00:00Z</updated>
-            <id>https://olivier3lanc.me/blog/2026-11-new-frontend-links-november-2027/</id>
+            <id>https://olivier3lanc.me/blog/2026-11-new-frontend-links-november-2026/</id>
             <author>
                 <name>Olivier 3lanc</name>
             </author>

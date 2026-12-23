@@ -40,6 +40,9 @@ ogImageUrl: "https://og-image.vercel.app/**Frontend%20Links**.png?theme=dark&md=
 ## AI
 
 * [Detect AI-generated images at scale](https://sightengine.com/detect-ai-generated-images) Our AI image detector automatically detects images from popular AI generators. No watermarks needed.
+* [crisp.photos](https://crisp.photos/) Free image upscaler & photo enhancer: Increase resolution 4× (eg. 512px → 2048px)
+Private · runs in your browser·No signup · no uploads·WebGPU accelerated
+* [wipe.photos](https://wipe.photos/) Paint over objects, people, text, or logos. The AI fills in the background. Free, no watermark, and your photo stays on your device.·WebGPU accelerated
 
 ## Archiving
 
@@ -141,6 +144,7 @@ ogImageUrl: "https://og-image.vercel.app/**Frontend%20Links**.png?theme=dark&md=
 
 ## Converters
 
+* [Filee](https://github.com/KnifeLemon/Filee) Free, open-source file converter. Convert 300+ formats offline by drag & drop — images, PDF, Word, Excel, PowerPoint, HWP/HWPX, video, audio, e-books and archives. No upload, no Office needed.
 * [Convert to it!](https://p2r3.github.io/convert/) Truly universal online file converter. Private, on-device conversion across mediums.
 
 ## CSS 3D
@@ -149,6 +153,7 @@ ogImageUrl: "https://og-image.vercel.app/**Frontend%20Links**.png?theme=dark&md=
 
 ## CSS Animations
 
+* [Ease | Satisium](https://github.com/satisium/ease) Design motion that feels real. The ultimate easing visualization and generation tool for modern frontend development.
 * [ease-master](https://github.com/satishkumarsajjan/ease-master) Design motion that feels real. The ultimate easing visualization and generation tool for modern frontend development. 
 
 ## CSS Backgrounds
@@ -194,6 +199,7 @@ ogImageUrl: "https://og-image.vercel.app/**Frontend%20Links**.png?theme=dark&md=
 
 ## Collections
 
+* [Discover](https://tympanus.net/codrops/discover/) Tools, products and resources for the creative web
 * [Sites et outils numériques proposés par Cédric Eyssette](https://eyssette.github.io/) Sites et outils numériques proposés par Cédric Eyssette : cours de philosophie, formations pédagogiques, logiciels en ligne libres et gratuits souvent fondés sur l’utilisation du Markdown et hébergés sur la Forge
 * [les-amoureux-du-web](https://codeberg.org/jrm-omg/les-amoureux-du-web) Une chouette collection de liens top moumoute pour nous, les devs. Moumoute. Dave. On se comprend.
 * [Dead Simple Sites](https://deadsimplesites.com/) Minimal Website Inspiration. Dead Simple Sites curates the most minimal sites on the web.
@@ -331,6 +337,7 @@ ogImageUrl: "https://og-image.vercel.app/**Frontend%20Links**.png?theme=dark&md=
 
 ## Fun to try
 
+* [Penna](https://penna.luruke.com/) Ciao, generative handwriting text and WebGL.
 * [Page Rage](https://page-rage.com/) Page Rage is a free game that lets you destroy any page. Dealing with things in a healthy way is overrated. Hide from your problems and break things instead!
 * [Periodic Table of HTML Elements](https://blog.alena.rocks/en/artifacts/html-elements/) All 115 elements of the current HTML specification laid out as a periodic table: search, filters by spec section and links to MDN.
 * [Ancient Earth](https://dinosaurpictures.org/ancient-earth) Earth looked very different long ago. Search for addresses across 750 million years of Earth's history.
@@ -461,6 +468,7 @@ ogImageUrl: "https://og-image.vercel.app/**Frontend%20Links**.png?theme=dark&md=
 
 ## JS Animation
 
+* [img-auto-parallax](https://img-auto-parallax.vercel.app/) An &lt;img&gt; drop-in WebComponent that brings any photo to life with depth and parallax effects, right on the device.
 * [Spoiler JS](https://github.com/shajidhasan/spoilerjs) A framework-agnostic web component for creating beautiful spoiler effects with Telegram-inspired particle animations
 * [The Pixel Canvas Shimmer Effect](https://ryanmulligan.dev/blog/pixel-canvas/) The one about a Web Component that reveals a shimmering pixel background when its parent element is hovered.
 * [lax.js](https://github.com/alexfoxy/lax.js)  Simple & lightweight (<4kb gzipped) vanilla JavaScript library to create smooth & beautiful animations when you scroll. 
@@ -585,6 +593,7 @@ ogImageUrl: "https://og-image.vercel.app/**Frontend%20Links**.png?theme=dark&md=
 
 ## JS Maps
 
+* [GeoLibre](https://geolibre.app/) A lightweight, cloud-native GIS platform for visualizing, exploring, and analyzing geospatial data across desktop and web environments, with a responsive layout for mobile screens.
 * [Terra Draw](https://github.com/JamesLMilner/terra-draw) A JavaScript library for frictionless drawing on web maps
 * [openfreemap](https://github.com/hyperknot/openfreemap) Free and open-source map hosting solution with custom styles for websites and apps, using OpenStreetMap data - hyperknot/openfreemap
 * [OpenFreeMap](https://openfreemap.org/) OpenFreeMap – Open-Source Map Hosting lets you display custom maps on your website and apps for free.
@@ -701,6 +710,7 @@ ogImageUrl: "https://og-image.vercel.app/**Frontend%20Links**.png?theme=dark&md=
 
 ## Learning
 
+* [UI style guides](https://aresluna.org/ui-style-guides/) A library of every single UI style guide and guideline document
 * [Animating CSS border-image ](https://css-tricks.com/animating-css-border-image/) Border images are an overlooked feature. One neat fact is that border image slices can run across entire borders on an element, and animating it creates beautiful effects.
 * [Interface cheat sheet](https://interfaces.dev/cheat-sheet) A mix of best practices and personal preferences that help build better interfaces.
 * [JPEG XL vs AVIF for web use-cases](https://jakearchibald.com/2026/jpeg-xl-vs-avif/) JPEG XL has now landed in all major browsers, so Jake Archibald took a closer look at what it's good/bad at compared to other formats.

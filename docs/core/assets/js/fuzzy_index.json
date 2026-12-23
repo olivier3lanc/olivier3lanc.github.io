@@ -120,7 +120,7 @@
             "description": "Newly added links post frontend-links"
         },
         {
-            "url": "/blog/2026-11-new-frontend-links-november-2027/",
+            "url": "/blog/2026-11-new-frontend-links-november-2026/",
             "title": "Frontend Links November 2026",
             "description": "Newly added links post frontend-links"
         },
@@ -138,5 +138,10 @@
             "url": "/tags/",
             "title": "./core/libdoc_tags.liquid",
             "description": " "
+        },
+        {
+            "url": "/blog/2026-12-new-frontend-links-december-2026/",
+            "title": "Frontend Links December 2026",
+            "description": "Newly added links post frontend-links"
         }
 ]
