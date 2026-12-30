@@ -48,7 +48,7 @@ eleventyExcludeFromCollections: true
             </author>
             <content type="html">
                 {% if post.data.ogImageUrl !== false and post.data.ogImageUrl != '' and post.data.ogImageUrl != null %}
-                    &lt;img src=&quot;{{ post.data.ogImageUrl }}&quot; alt=&quot;{{ post.data.title }}&quot;&gt;
+                    &lt;img src=&quot;{% if post.data.ogImageUrl[0] == '/' %}https://olivier3lanc.me{% endif %}{{ post.data.ogImageUrl }}&quot; alt=&quot;{{ post.data.title }}&quot;&gt;
                 {% endif %}
                 {{- post.content | renderTransforms(post.data.page, rootURL) -}}
             </content>

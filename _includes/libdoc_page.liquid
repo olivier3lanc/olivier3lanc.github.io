@@ -22,6 +22,8 @@
     <meta property="og:url" content="{{ page.url }}">
     <meta property="og:title" content="{{ pageTitle }}">
     <meta property="og:description" content="{{ pageDescription }}">
+{%- assign ogStart = pageOgImageUrl | slice: 0 -%}
+{%- if ogStart == "/" -%}{%- assign pageOgImageUrl = pageOgImageUrl | prepend: libdocConfig.productionUrl -%}{%- endif -%}
     <meta property="og:image" content="{{ pageOgImageUrl }}">
     
     <!-- Twitter -->

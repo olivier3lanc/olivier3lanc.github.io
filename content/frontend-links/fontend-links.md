@@ -10,7 +10,7 @@ eleventyNavigation:
 date: 2026-11-26
 tags:
     - frontend-links
-ogImageUrl: "https://og-image.vercel.app/**Frontend%20Links**.png?theme=dark&md=1&fontFamily=source-sans-pro&fontSize=140px"
+ogImageUrl: "/assets/ogimage-olivier-3lanc.png"
 ---
 ## Everyday use
 

@@ -4,7 +4,7 @@ title: "Frontend Links March 2026"
 description: "Newly added links with CSS, JavaScript, articles and fun"
 layout: libdoc_page.liquid
 permalink: "{{ libdocConfig.blogSlug }}/{{ page.fileSlug }}/index.html"
-ogImageUrl: "https://og-image.vercel.app/**Frontend%20Links%20**March%202026.png?theme=dark&md=1&fontFamily=source-sans-pro&fontSize=100px"
+ogImageUrl: "/assets/img/og/march-2026.webp"
 tags:
     - post
     - frontend-links

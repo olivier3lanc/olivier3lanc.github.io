@@ -4,7 +4,7 @@ title: Frontend Links August 2025
 description: Newly added links
 layout: libdoc_page.liquid
 permalink: "{{ libdocConfig.blogSlug }}/{{ page.fileSlug }}/index.html"
-ogImageUrl: "https://og-image.vercel.app/**Frontend%20Links%20**August%202025.png?theme=dark&md=1&fontFamily=source-sans-pro&fontSize=100px"
+ogImageUrl: "/assets/img/og/august-2025.webp"
 tags:
     - post
     - frontend-links
