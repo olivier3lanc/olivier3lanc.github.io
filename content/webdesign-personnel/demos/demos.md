@@ -12,7 +12,7 @@ date: git Last Modified
 ## Breaking Bad
 
 <figure class="long-shadow">
-    <img src="/sources/webdesign/breaking-bad.png"
+    <img src="/assets/img/webdesign/breaking-bad.png"
         alt="Écrans Breaking Bad">
     <figcaption>Réplique HTML du générique de la série Breaking Bad.</figcaption>
 </figure>
@@ -22,7 +22,7 @@ date: git Last Modified
 ## La Casa de Papel
 
 <figure class="long-shadow">
-    <img src="/sources/webdesign/html5_la_casa_de_papel.webp"
+    <img src="/assets/img/webdesign/html5_la_casa_de_papel.webp"
         alt="Écrans La Casa de Papel">
     <figcaption>Démo La Casa de Papel réalisée à partir des cinématiques présentes dans le générique des épisodes.</figcaption>
 </figure>
@@ -32,7 +32,7 @@ date: git Last Modified
 ## D A R K
 
 <figure class="long-shadow">
-    <img src="/sources/webdesign/dark-cinematics.webp"
+    <img src="/assets/img/webdesign/dark-cinematics.webp"
         alt="Écrans D A R K">
     <figcaption>Démo de la série D A R K réalisée à partir des cinématiques présentes dans le générique des épisodes.</figcaption>
 </figure>

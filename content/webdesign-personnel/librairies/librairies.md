@@ -12,7 +12,7 @@ date: git Last Modified
 ## DPiCSS
 
 <figure>
-    <img src="/sources/webdesign/librairie-dpicss.png"
+    <img src="/assets/img/webdesign/librairie-dpicss.png"
         alt="Écrans Librairie CSS DPiCSS">
     <figcaption>Une petite bibliothèque CSS permettant d'afficher des images animées ou en haute définition au clic.</figcaption>
 </figure>
@@ -23,7 +23,7 @@ date: git Last Modified
 ## Scroll Btween
 
 <figure>
-    <img src="/sources/webdesign/librairie-scroll-btween.jpg"
+    <img src="/assets/img/webdesign/librairie-scroll-btween.jpg"
         alt="Écrans Librairie JS Scroll Btween">
     <figcaption>Scroll Btween a été conçu pour faire basculer n'importe quelle valeur CSS sur n'importe quel élément DOM en fonction de sa position dans la fenêtre de visualisation.</figcaption>
 </figure>
@@ -34,7 +34,7 @@ date: git Last Modified
 ## Scroll Frames
 
 <figure>
-    <img src="/sources/webdesign/librairie-scroll-frames.jpg"
+    <img src="/assets/img/webdesign/librairie-scroll-frames.jpg"
         alt="Écrans Librairie JS Scroll Frames">
     <figcaption>Animer des séquences d'images fixes sur n'importe quel élément DOM en fonction de sa position dans la fenêtre de visualisation.</figcaption>
 </figure>

@@ -18,7 +18,7 @@ Les intégrations web responsive qui suivent on été réalisées en tenant comp
 ### Macif Projet Auto
 
 <figure>
-    <img src="/sources/pro/macif-projet-auto.png"
+    <img src="/assets/img/pro/macif-projet-auto.png"
         alt="Écrans site Macif Projet Auto">
     <figcaption>Application web de la <a href="https://macif.fr">Macif</a> dédiée à l’achat de véhicules neufs et d’occasion. Intégration HTML, CSS basée sur <a href="#bricss">BRiCSS</a>, Vanilla JavaScript.</figcaption>
 </figure>
@@ -28,7 +28,7 @@ Les intégrations web responsive qui suivent on été réalisées en tenant comp
 ### Prospect
 
 <figure>
-    <img src="/sources/pro/prospect.png"
+    <img src="/assets/img/pro/prospect.png"
         alt="Écrans application Prospect">
     <figcaption>Interface responsive d’une application privée fournissant des informations stratégiques sur les flottes de véhicules.</figcaption>
 </figure>
@@ -36,7 +36,7 @@ Les intégrations web responsive qui suivent on été réalisées en tenant comp
 ### BOS UI
 
 <figure>
-    <img src="/sources/pro/bosui.png"
+    <img src="/assets/img/pro/bosui.png"
         alt="Écrans BOS UI">
     <figcaption>Bundle <a href="https://symfony.com/">Symfony</a> contenant des ressources UI dédiées aux back-offices.</figcaption>
 </figure>
@@ -44,7 +44,7 @@ Les intégrations web responsive qui suivent on été réalisées en tenant comp
 ### Open Hive
 
 <figure>
-    <img src="/sources/pro/openhive.png"
+    <img src="/assets/img/pro/openhive.png"
         alt="Écrans Open Hive">
     <figcaption>Market place automobile. Intégration HTML, CSS basée sur <a href="#bricss">BRiCSS</a>, Vanilla JavaScript.</figcaption>
 </figure>
@@ -54,7 +54,7 @@ Les intégrations web responsive qui suivent on été réalisées en tenant comp
 ### Skoda rent
 
 <figure>
-    <img src="/sources/pro/skoda-rent.png"
+    <img src="/assets/img/pro/skoda-rent.png"
         alt="Écrans Skoda Rent">
     <figcaption>Site e-commerce web, plate-forme Skoda de réservation de véhicules. Intégration HTML, CSS basée sur <a href="#bricss">BRiCSS</a>, Vanilla JavaScript.</figcaption>
 </figure>
@@ -64,7 +64,7 @@ Les intégrations web responsive qui suivent on été réalisées en tenant comp
 ### Hyundai rent
 
 <figure>
-    <img src="/sources/pro/hyundai-rent.png"
+    <img src="/assets/img/pro/hyundai-rent.png"
         alt="Écrans Hyundai Rent">
     <figcaption>Site e-commerce web, plate-forme Hyundai (MOCEAN Rent) de réservation de véhicules. Intégration HTML, CSS basée sur <a href="#bricss">BRiCSS</a>, Vanilla JavaScript.</figcaption>
 </figure>
@@ -74,7 +74,7 @@ Les intégrations web responsive qui suivent on été réalisées en tenant comp
 ### Eleventy LibDoc
 
 <figure>
-    <img src="/sources/pro/eleventy-libdoc.png"
+    <img src="/assets/img/pro/eleventy-libdoc.png"
         alt="Écrans Eleventy LibDoc">
     <figcaption>Outil de création de documentation. Réalisation complète HTML, CSS basée sur <a href="#bricss">BRiCSS</a>, Vanilla JavaScript.</figcaption>
 </figure>
@@ -84,7 +84,7 @@ Les intégrations web responsive qui suivent on été réalisées en tenant comp
 ### BRiCSS
 
 <figure>
-    <img src="/sources/pro/bricss.png"
+    <img src="/assets/img/pro/bricss.png"
         alt="Écrans BRiCSS">
     <figcaption>Outil de création de librairie CSS bas niveau. Réalisation complète HTML, CSS et Vanilla JavaScript.</figcaption>
 </figure>
@@ -94,7 +94,7 @@ Les intégrations web responsive qui suivent on été réalisées en tenant comp
 ### UCAR
 
 <figure>
-    <img src="/sources/pro/ucar.png"
+    <img src="/assets/img/pro/ucar.png"
         alt="Écrans UCAR">
     <figcaption>Site de location de véhicules. Intégration HTML, CSS basée et Vanilla JavaScript.</figcaption>
 </figure>
@@ -104,7 +104,7 @@ Les intégrations web responsive qui suivent on été réalisées en tenant comp
 ### UCAR Groupe
 
 <figure>
-    <img src="/sources/pro/ucar-groupe.png"
+    <img src="/assets/img/pro/ucar-groupe.png"
         alt="Écrans UCAR Groupe">
     <figcaption>Prototype fonctionnel du site UCAR Groupe. Intégration HTML, CSS et Vanilla JavaScript.</figcaption>
 </figure>
@@ -124,7 +124,7 @@ Autres pages :
 ### CMS sfMelody
 
 <figure>
-    <img src="/sources/pro/sf-melody.png"
+    <img src="/assets/img/pro/sf-melody.png"
         alt="Écrans CMS sfMelody">
     <figcaption>Création d’un <abbr title="Content Management System">CMS</abbr> basé sur le framework <a href="https://symfony.com/">Symfony</a>. Réalisation complète HTML, CSS basée sur <a href="#bricss">BRiCSS</a>, Vanilla JavaScript.</figcaption>
 </figure>
@@ -132,7 +132,7 @@ Autres pages :
 ### GOA
 
 <figure>
-    <img src="/sources/pro/goa.png"
+    <img src="/assets/img/pro/goa.png"
         alt="Écrans GOA">
     <figcaption>Création du front-office du site web d’une application de location de véhicule moyenne et longue durée. Intégration complète HTML, CSS, Vanilla JavaScript.</figcaption>
 </figure>
@@ -143,7 +143,7 @@ Autres pages :
 ### Cosmobilis
 
 <figure>
-    <img src="/sources/pro/cosmobilis.png"
+    <img src="/assets/img/pro/cosmobilis.png"
         alt="Écrans Cosmobilis">
     <figcaption>Site web de la maison-mère de BYmyCAR et UCAR en 2022. Intégration complète HTML, CSS et Vanilla JavaScript.</figcaption>
 </figure>
@@ -153,7 +153,7 @@ Autres pages :
 ### Marcel Rent proto
 
 <figure>
-    <img src="/sources/pro/marcel-rent.png"
+    <img src="/assets/img/pro/marcel-rent.png"
         alt="Écrans Marcel Rent">
     <figcaption>Prototype fonctionnel d’un projet d'’application de location de véhicule. Design et intégration HTML, CSS et Vanilla JavaScript.</figcaption>
 </figure>
@@ -163,7 +163,7 @@ Autres pages :
 ### ByMyCar
 
 <figure>
-    <img src="/sources/pro/bymycar.png"
+    <img src="/assets/img/pro/bymycar.png"
         alt="Écrans BYmyCAR">
     <figcaption>Prototype fonctionnel de la refonte du site <a href="https://www.bymycar.fr">BYmyCAR</a> en 2020. Intégration et design HTML, CSS et JavaScript.</figcaption>
 </figure>
@@ -174,7 +174,7 @@ Autres pages :
 ### Jekyll LibDoc
 
 <figure>
-    <img src="/sources/pro/jekyll-libdoc.png"
+    <img src="/assets/img/pro/jekyll-libdoc.png"
         alt="Écrans Jekyll LibDoc">
     <figcaption>Générateur de documentation avec bac à sable JavaScript et recherche intégrée. Réalisation complète Ruby, Liquid, design et intégration HTML, CSS et JavaScript.</figcaption>
 </figure>
@@ -185,7 +185,7 @@ Autres pages :
 ### Sidr
 
 <figure>
-    <img src="/sources/pro/panotour-sidr.jpg"
+    <img src="/assets/img/pro/panotour-sidr.jpg"
         alt="Écrans Panotour Sidr">
     <figcaption>Template portfolio pour Kolor Panotour 2.0.</figcaption>
 </figure>
@@ -195,7 +195,7 @@ Autres pages :
 ### Bubbles
 
 <figure>
-    <img src="/sources/pro/panotour-bubbles.jpg"
+    <img src="/assets/img/pro/panotour-bubbles.jpg"
         alt="Écrans Panotour Bubbles">
     <figcaption>Template pour Kolor Panotour 2.0.</figcaption>
 </figure>
@@ -205,7 +205,7 @@ Autres pages :
 ### GoPro VR
 
 <figure>
-    <img src="/sources/pro/gopro-vr-homepage.jpg"
+    <img src="/assets/img/pro/gopro-vr-homepage.jpg"
         alt="Écrans page d’accueil GoPro VR">
     <figcaption>Page d’accueil du site web officiel GoPro <abbr title="Virtual Reality">VR</abbr>. Intégration HTML, CSS et JavaScript.</figcaption>
 </figure>
@@ -230,7 +230,7 @@ Autres pages:
 ### Paris 26 Gigapixels v2.0
 
 <figure>
-    <img src="/sources/pro/paris-26g.jpg"
+    <img src="/assets/img/pro/paris-26g.jpg"
         alt="Écrans Paris 26 Gigapixels v2">
     <figcaption>Initiative GoPro non déployée. Intégration HTML, CSS et JavaScript.</figcaption>
 </figure>
@@ -246,7 +246,7 @@ Création de librairies JavaScript pour les usages les plus courants.
 ### c-toggle.js
 
 <figure>
-    <img src="/sources/pro/c-toggle.js.png"
+    <img src="/assets/img/pro/c-toggle.js.png"
         alt="Écrans c-toggle.js">
     <figcaption>Librairie JavaScript dédiée à la bascule d’état des classes CSS d’un élément</figcaption>
 </figure>
@@ -257,7 +257,7 @@ Création de librairies JavaScript pour les usages les plus courants.
 ### c-tabs.js
 
 <figure>
-    <img src="/sources/pro/c-tabs.js.png"
+    <img src="/assets/img/pro/c-tabs.js.png"
         alt="Écrans c-tabs.js">
     <figcaption>Librairie JavaScript dédiée à la gestion d'onglets et tabulations.</figcaption>
 </figure>
@@ -268,7 +268,7 @@ Création de librairies JavaScript pour les usages les plus courants.
 ### c-preview.js
 
 <figure>
-    <img src="/sources/pro/c-preview.js.png"
+    <img src="/assets/img/pro/c-preview.js.png"
         alt="Écrans c-preview.js">
     <figcaption>Librairie JavaScript dédiée à l’affichage et des fichiers sélectionnés sur un input type=file</figcaption>
 </figure>
@@ -279,7 +279,7 @@ Création de librairies JavaScript pour les usages les plus courants.
 ### c-scrollsyncbar.js
 
 <figure>
-    <img src="/sources/pro/c-scrollsyncbar.js.png"
+    <img src="/assets/img/pro/c-scrollsyncbar.js.png"
         alt="Écrans c-scrollsyncbar.js">
     <figcaption>Librairie JavaScript permettant d’afficher/masquer des éléments HTML progressivement en fonction du sens de défilement de la fenêtre.</figcaption>
 </figure>
@@ -290,7 +290,7 @@ Création de librairies JavaScript pour les usages les plus courants.
 ### c-scrollspy.js
 
 <figure>
-    <img src="/sources/pro/c-scrollspy.js.png"
+    <img src="/assets/img/pro/c-scrollspy.js.png"
         alt="Écrans c-scrollspy.js">
     <figcaption>Librairie JavaScript dédiée à la détection de la position d’un élément DOM dans la fenêtre de visualisation.</figcaption>
 </figure>
@@ -305,7 +305,7 @@ Réalisations d’interfaces à partir de maquettes Photoshop.
 ### Maquettes Kolor Panotour 3
 
 <figure>
-    <img src="/sources/pro/maquette-panotour-3.webp"
+    <img src="/assets/img/pro/maquette-panotour-3.webp"
         alt="Maquettes Kolor Panotour 3">
     <figcaption>Création de maquettes haute fidélité pour Kolor Panotour 3</figcaption>
 </figure>
